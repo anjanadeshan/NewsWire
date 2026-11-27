@@ -9,20 +9,23 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/PHP-7.2+-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP 7.2+" />
-  <img src="https://img.shields.io/badge/Docker-Ready-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Ready" />
+  <img src="https://img.shields.io/badge/Docker-Optional_(Not_a_Must)-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Optional" />
   <img src="https://img.shields.io/badge/Database-Zero_Dependency-10b981?style=for-the-badge" alt="Zero Database" />
   <img src="https://img.shields.io/badge/API_Keys-None_Needed-3b82f6?style=for-the-badge" alt="No API Keys" />
-  <img src="https://img.shields.io/badge/SEO_%26_AEO-Schema.org_JSON--LD-f59e0b?style=for-the-badge" alt="SEO and AEO" />
+  <img src="https://img.shields.io/badge/Setup-1_Command_Run-f59e0b?style=for-the-badge" alt="1 Command Run" />
   <img src="https://img.shields.io/badge/Timezone-Asia%2FColombo_(%2B05%3A30)-06b6d4?style=for-the-badge" alt="Asia/Colombo" />
 </p>
 
 ---
 
-[🌐 **Live Local Access**](#-accessing-deshwire) &bull; [🚀 **Deploy Public URL**](#-making-it-publicly-accessible) &bull; [📰 **News Network**](#-verified-news-network) &bull; [⚡ **Key Features**](#-key-features) &bull; [🐳 **Docker Guide**](#-quick-start-with-docker) &bull; [📁 **Architecture**](#-project-architecture)
+[⚡ **Run (No Docker Needed)**](#-quick-start-no-docker-needed) &bull; [🐳 **Run with Docker (Optional)**](#-running-with-docker-optional) &bull; [🚀 **Deploy Public URL**](#-making-it-publicly-accessible) &bull; [📰 **News Network**](#-verified-news-network) &bull; [📁 **Architecture**](#-project-architecture)
 
 ---
 
 </div>
+
+> [!TIP]
+> **Docker is NOT required!** DeshWire is a pure, lightweight PHP application with zero database dependencies. You can run it directly on your machine in 2 seconds using PHP's built-in server (`php -S localhost:8080 -t src`), or drop the `src/` folder into XAMPP, WAMP, Laragon, or any standard cPanel web host. Docker is merely an optional convenience.
 
 ## 📖 What is DeshWire?
 
@@ -61,17 +64,13 @@ cloudflared tunnel --url http://localhost:8080
 ```
 > *Cloudflare will generate a secure live link (e.g. `https://random-subdomain.trycloudflare.com`) that you can share with anyone immediately.*
 
-#### Method B: Production VPS / Cloud Deployment
-Deploy to any Linux server (DigitalOcean, Linode, AWS EC2, Hetzner, Oracle Cloud):
-```bash
-# Clone repository
-git clone <your-repo-url> deshwire
-cd deshwire
+#### Method B: Production VPS / Cloud Server (Native or Docker)
+You can deploy DeshWire to any Linux server (Ubuntu, Debian, AlmaLinux) either directly on standard Apache/Nginx, or via Docker:
 
-# Start container in detached production mode
-docker compose up -d --build
-```
-Point your custom domain (e.g. `https://news.yourdomain.com`) to the server via Nginx or Caddy reverse proxy:
+- **Direct Native Deployment (No Docker):** Install PHP 7.2+ (`sudo apt install php php-curl php-xml`) and point your Apache `DocumentRoot` or Nginx `root` directly to the `src/` folder.
+- **Docker Deployment (Optional):** Run `docker compose up -d --build`.
+
+For Nginx reverse-proxying port 8080:
 ```nginx
 server {
     server_name news.yourdomain.com;
@@ -139,17 +138,40 @@ DeshWire continuously monitors and aggregates over **18+ verified newsrooms** or
 
 ---
 
-## 🐳 Quick Start with Docker
+## ⚡ Quick Start (No Docker Needed)
 
-### Prerequisites
-- [Docker](https://www.docker.com/products/docker-desktop/) and [Docker Compose](https://docs.docker.com/compose/) installed on your machine.
+DeshWire is built with standard vanilla PHP (7.2+) and requires **no MySQL, no PostgreSQL, and no external extensions**. You do **not** need Docker to run or deploy it.
 
-### 1. Clone & Start Container
+### Option 1: Built-in PHP Web Server (Instant — 1 Command)
+Open your terminal in the project directory and run:
+
 ```bash
-# Navigate to the project root
 cd d:\projects\dc1
+php -S localhost:8080 -t src
+```
+*Open [**http://localhost:8080**](http://localhost:8080) in your browser. The site is live immediately!*
 
-# Build and start the container
+### Option 2: XAMPP / WampServer / Laragon
+1. Copy or link the `src/` folder into your local server root:
+   - **XAMPP:** `C:\xampp\htdocs\deshwire\`
+   - **Laragon:** `C:\laragon\www\deshwire\`
+   - **WampServer:** `C:\wamp64\www\deshwire\`
+2. Open [**http://localhost/deshwire/**](http://localhost/deshwire/) in your browser.
+
+### Option 3: Standard Shared Web Hosting (cPanel / DirectAdmin / FTP)
+Because DeshWire requires zero databases and zero build steps:
+1. Upload the contents of the `src/` folder directly to your host's `public_html` via FTP or cPanel File Manager.
+2. Your live website is running immediately!
+
+---
+
+## 🐳 Running with Docker (Optional)
+
+If you use Docker in your workflow or want containerized deployment on a cloud VPS:
+
+### 1. Start the Container
+```bash
+cd d:\projects\dc1
 docker compose up -d --build
 ```
 
@@ -157,27 +179,15 @@ docker compose up -d --build
 ```bash
 docker compose ps
 ```
-*You should see `nexus_news_app` running and listening on port `0.0.0.0:8080->80/tcp`.*
+*`nexus_news_app` will be running on port `0.0.0.0:8080->80/tcp`.*
 
 ### 3. Open in Browser
-Visit [**http://localhost:8080**](http://localhost:8080) to view your live briefing wire.
+Visit [**http://localhost:8080**](http://localhost:8080).
 
-### 4. Stopping the App
+### 4. Stopping the Container
 ```bash
 docker compose down
 ```
-
----
-
-## 💻 Alternative: Running Without Docker (Native PHP)
-
-If you prefer to run natively without Docker, all you need is **PHP 7.2 or higher** with `curl` and `simplexml` extensions enabled:
-
-```bash
-# From the project root, start PHP's built-in web server pointing to src/
-php -S localhost:8080 -t src
-```
-Then open [**http://localhost:8080**](http://localhost:8080) in your browser.
 
 ---
 
