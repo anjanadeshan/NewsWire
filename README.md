@@ -1,200 +1,276 @@
-# ⚡ NEXUS // Dockerized PHP 7.2 + MySQL Modern News App
+<div align="center">
 
-A modern, futuristic black-themed web application built to help you **master Docker fundamentals** using a classic multi-container stack: **PHP 7.2 (Apache)** and **MySQL 8.0**.
+<img src="logo.jfif" alt="DeshWire Logo" width="130" style="border-radius: 50%; box-shadow: 0 4px 20px rgba(0,0,0,0.5); margin-bottom: 12px;" />
 
----
+# DeshWire
+### Sri Lanka & Global News Briefing
 
-## 🚀 Key Features
+*An ultra-fast, editorial-grade real-time news wire curating live verified Sri Lankan breaking news, world geopolitics, and deep tech intelligence — 100% standalone with zero database or API keys required.*
 
-1. **Page 1: Multi-Source Live News Stream (`/index.php`)**:
-   - **🇱🇰 Sri Lankan Sinhala News**: Direct integration with the free **Helakuru Esana API** (`https://esana-api.vercel.app/EsanaV3`) supporting full Sinhala Unicode (`utf8mb4`) and bilingual English subtitles!
-   - **🚀 Space & Astronomy**: Spaceflight News API (`api.spaceflightnewsapi.net`).
-   - **💻 Global Tech Wire**: Hacker News Algolia API (`hn.algolia.com`).
-   - **⚡ Developer & Engineering**: Dev.to Articles API (`dev.to/api/articles`).
-   - **Interactive Channel Filter**: Easily toggle between `ALL`, `HELAKURU ESANA`, `SPACEFLIGHT`, `HACKER NEWS`, or `DEV.TO`.
-   - **"STORE TO DB"**: Instantly commits the selected article (in English or Sinhala) directly into the MySQL database vault with AJAX feedback.
-   - **⚡ "Load More" Pagination**: Dynamic async pagination appends new batches of transmissions without page reload.
-
-2. **Page 2: Database News Vault (`/saved.php`)**:
-   - Reads saved news directly from the MySQL database table (`saved_news`).
-   - **⚡ "Load More" Pagination**: SQL `LIMIT` and `OFFSET` queries dynamically load additional archived records on demand.
-   - Beautiful Noto Sans Sinhala font rendering for Sinhala articles.
-   - Real-time client-side keyword search filter across Sinhala and English text.
-   - **"PURGE FROM DB"** button to delete records and test SQL `DELETE` queries.
-
-3. **Modern Futuristic Black Theme**:
-   - Cyberpunk HUD styling with deep obsidian darks, glowing neon cyan (`#00f0ff`) and electric violet accents.
-   - Glassmorphic cards with smooth hover animations.
-   - Top status ticker displaying real-time Docker bridge, PHP 7.2, and MySQL connection status.
+<p align="center">
+  <img src="https://img.shields.io/badge/PHP-7.2+-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP 7.2+" />
+  <img src="https://img.shields.io/badge/Docker-Ready-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Ready" />
+  <img src="https://img.shields.io/badge/Database-Zero_Dependency-10b981?style=for-the-badge" alt="Zero Database" />
+  <img src="https://img.shields.io/badge/API_Keys-None_Needed-3b82f6?style=for-the-badge" alt="No API Keys" />
+  <img src="https://img.shields.io/badge/SEO_%26_AEO-Schema.org_JSON--LD-f59e0b?style=for-the-badge" alt="SEO and AEO" />
+  <img src="https://img.shields.io/badge/Timezone-Asia%2FColombo_(%2B05%3A30)-06b6d4?style=for-the-badge" alt="Asia/Colombo" />
+</p>
 
 ---
 
-## 📂 Project Structure
+[🌐 **Live Local Access**](#-accessing-deshwire) &bull; [🚀 **Deploy Public URL**](#-making-it-publicly-accessible) &bull; [📰 **News Network**](#-verified-news-network) &bull; [⚡ **Key Features**](#-key-features) &bull; [🐳 **Docker Guide**](#-quick-start-with-docker) &bull; [📁 **Architecture**](#-project-architecture)
+
+---
+
+</div>
+
+## 📖 What is DeshWire?
+
+**DeshWire** is a lightweight, high-performance news aggregation wire built for readers who demand clean, ad-free, and real-time updates. It unites localized **Sri Lankan journalism** (bilingual Sinhala and English) with **premier international newsrooms** and **deep technology reporting** into a single cohesive, high-speed interface.
+
+### Why DeshWire?
+- **Zero API Keys & Zero Paywalls:** Operates exclusively using public syndication endpoints and open APIs.
+- **Zero Database Overhead:** Highly efficient file-based multi-thread cache (`src/cache/`) with automatic 5-minute TTL invalidation.
+- **Server-Side Rendering (SSR) + Client Hydration:** Pre-renders the first batch of 18 stories directly on the server for an instant 0ms first-contentful paint, followed by seamless infinite scroll.
+- **Rich Media Enrichment:** Real-time parallel OpenGraph scrapers recover high-resolution cover photos for feeds that omit images in their raw XML (Ada Derana, DW, Al Jazeera, The Island LK).
+- **Ad-Free Editorial Aesthetic:** Inspired by modern editorial desks (The Atlantic, NYT, Financial Times) with deep obsidian backgrounds, typography tuned for readability, and instant modal briefing drawers.
+
+---
+
+## 🌐 Accessing DeshWire
+
+### Local Development / Home Server
+When running locally via Docker or PHP's built-in server:
+```text
+http://localhost:8080
+```
+
+### 🌍 Making It Publicly Accessible
+Deploy DeshWire to the web instantly using any of the following methods:
+
+#### Method A: Instant Zero-Config Public URL with Cloudflare Tunnel (Free)
+If you are running DeshWire on your local computer or homelab and want an immediate secure public HTTPS link without port forwarding:
+```bash
+# 1. Install cloudflared (if not already installed)
+# Windows (winget): winget install Cloudflare.cloudflared
+# macOS (brew): brew install cloudflare/cloudflare/cloudflared
+# Linux: sudo apt-get install cloudflared
+
+# 2. Expose local port 8080 to a global HTTPS URL:
+cloudflared tunnel --url http://localhost:8080
+```
+> *Cloudflare will generate a secure live link (e.g. `https://random-subdomain.trycloudflare.com`) that you can share with anyone immediately.*
+
+#### Method B: Production VPS / Cloud Deployment
+Deploy to any Linux server (DigitalOcean, Linode, AWS EC2, Hetzner, Oracle Cloud):
+```bash
+# Clone repository
+git clone <your-repo-url> deshwire
+cd deshwire
+
+# Start container in detached production mode
+docker compose up -d --build
+```
+Point your custom domain (e.g. `https://news.yourdomain.com`) to the server via Nginx or Caddy reverse proxy:
+```nginx
+server {
+    server_name news.yourdomain.com;
+    location / {
+        proxy_pass http://127.0.0.1:8080;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+}
+```
+
+---
+
+## 📰 Verified News Network
+
+DeshWire continuously monitors and aggregates over **18+ verified newsrooms** organized into 3 curated desks:
+
+| Category | Source Name | Language | Format / Protocol | Enrichment |
+| :--- | :--- | :--- | :--- | :--- |
+| **🇱🇰 Sri Lanka** | **Helakuru Esana** | Sinhala / English | REST JSON V4 | Native Thumbnails |
+| **🇱🇰 Sri Lanka** | **Ada Derana (සිංහල)** | Sinhala | RSS 2.0 | Parallel `og:image` Extraction |
+| **🇱🇰 Sri Lanka** | **Ada Derana (English)** | English | RSS 2.0 | Parallel `og:image` Extraction |
+| **🇱🇰 Sri Lanka** | **The Island LK** | English | RSS 2.0 | Parallel `og:image` Extraction |
+| **🇱🇰 Sri Lanka** | **EconomyNext** | English | RSS 2.0 | Inline Media Extraction |
+| **🇱🇰 Sri Lanka** | **Lanka Business Online (LBO)** | English | RSS 2.0 | Inline Media Extraction |
+| **🌍 World** | **BBC World** | English | RSS 2.0 | Native Media Thumbnails |
+| **🌍 World** | **Al Jazeera English** | English | RSS 2.0 | Parallel `og:image` Extraction |
+| **🌍 World** | **The New York Times (World)** | English | RSS 2.0 | Media Content Module |
+| **🌍 World** | **France 24** | English | RSS 2.0 | Enclosure Modules |
+| **🌍 World** | **Deutsche Welle (DW News)** | English | RDF / XML | Parallel `og:image` Extraction |
+| **🌍 World** | **NPR News** | English | RSS 2.0 | Inline Media Extraction |
+| **⚡ Tech & AI** | **MIT Technology Review** | English | RSS 2.0 | Inline Media Extraction |
+| **⚡ Tech & AI** | **The Register** | English | Atom 1.0 | Media Enclosures |
+| **⚡ Tech & AI** | **Ars Technica** | English | RSS 2.0 | Inline Media Extraction |
+| **⚡ Tech & AI** | **The Verge** | English | Atom 1.0 | Inline Media Extraction |
+| **⚡ Tech & AI** | **Hacker News (Algolia Wire)** | English | REST API | Instant Story Links |
+| **⚡ Tech & AI** | **Spaceflight News** | English | REST API v4 | HD Satellite Imagery |
+
+---
+
+## ⚡ Key Features
+
+### 1. Hybrid Server-Side Rendering (SSR) & Instant Hydration
+- No blank screens or layout shifting. The initial payload includes 18 fully rendered HTML story cards complete with semantic Schema.org microdata.
+- Subsequent pages are dynamically fetched via asynchronous `fetch()` calls to `/?ajax_news=1`.
+
+### 2. Timezone Normalization (`Asia/Colombo`)
+- Enforces Sri Lankan Standard Time (`UTC+05:30`) globally across both international feeds (BBC, NYT, DW) and local feeds (Esana, Derana).
+- Automatically converts relative time stamps ("5m ago", "1h ago", "Yesterday") with zero future-time skew.
+
+### 3. Smart Media Enrichment Engine
+- Multi-curl asynchronous worker crawls article pages in parallel (under 800ms) for sources whose RSS feeds omit images.
+- Caches discovered high-resolution preview graphics in `src/cache/media_*.json` to eliminate redundant HTTP requests.
+
+### 4. Advanced SEO & Answer Engine Optimization (AEO)
+- **Schema.org JSON-LD**: Embeds structured `NewsMediaOrganization`, `WebSite`, and dynamic `ItemList` with nested `NewsArticle` schemas.
+- **AI-Friendly Crawler Directives**: Fully configured `robots.txt`, dynamic `sitemap.xml` with automatic `.htaccess` rewrite, OpenGraph tags, and Twitter summary cards.
+- Optimized for discovery across Google Search, Google News, Bing, Perplexity AI, ChatGPT, and Claude.
+
+### 5. Quick-Scan Modal Reader & Filter Controls
+- Click any headline or "Read briefing" to open an overlay drawer with clean summary paragraphs, source badges, and direct links to the original coverage.
+- Filter by topic (`Quick Briefing`, `Sri Lanka`, `International`, `Tech & Science`) or isolate a specific publisher with active filter badges.
+
+---
+
+## 🐳 Quick Start with Docker
+
+### Prerequisites
+- [Docker](https://www.docker.com/products/docker-desktop/) and [Docker Compose](https://docs.docker.com/compose/) installed on your machine.
+
+### 1. Clone & Start Container
+```bash
+# Navigate to the project root
+cd d:\projects\dc1
+
+# Build and start the container
+docker compose up -d --build
+```
+
+### 2. Verify Container Status
+```bash
+docker compose ps
+```
+*You should see `nexus_news_app` running and listening on port `0.0.0.0:8080->80/tcp`.*
+
+### 3. Open in Browser
+Visit [**http://localhost:8080**](http://localhost:8080) to view your live briefing wire.
+
+### 4. Stopping the App
+```bash
+docker compose down
+```
+
+---
+
+## 💻 Alternative: Running Without Docker (Native PHP)
+
+If you prefer to run natively without Docker, all you need is **PHP 7.2 or higher** with `curl` and `simplexml` extensions enabled:
+
+```bash
+# From the project root, start PHP's built-in web server pointing to src/
+php -S localhost:8080 -t src
+```
+Then open [**http://localhost:8080**](http://localhost:8080) in your browser.
+
+---
+
+## 📁 Project Architecture
 
 ```text
 d:/projects/dc1/
-├── Dockerfile              # Instructions to build the PHP 7.2 + Apache image with PDO MySQL
-├── docker-compose.yml      # Orchestrates PHP, MySQL, and phpMyAdmin containers
-├── .dockerignore           # Excludes unnecessary files from the Docker image build
-├── sql/
-│   └── init.sql            # Automatically executed by MySQL to create database schema on boot
-├── src/                    # PHP application code (Live-mounted into container)
-│   ├── config.php          # Database credentials & API endpoints
-│   ├── db.php              # PDO database handler with pagination queries & auto-retry
-│   ├── api_loader.php      # Multi-source API aggregator with page/limit offset support
-│   ├── card_template.php   # Reusable cyber card HTML renderer
-│   ├── actions.php         # Controller handling Save and Delete actions (AJAX & POST)
-│   ├── header.php          # Cyberpunk navigation & system status HUD
-│   ├── footer.php          # Futuristic footer & global async event handlers
-│   ├── index.php           # Page 1: Multi-source live news stream with Load More
-│   ├── saved.php           # Page 2: Database news vault with Load More
-│   └── css/
-│       └── style.css       # Ultra-modern futuristic black styling
-└── README.md               # Your step-by-step Docker learning guide
-```
-
-
----
-
-## 🐳 Step-by-Step Guide: Running with Docker
-
-### Step 1: Open Terminal in the Project Directory
-Make sure your terminal (PowerShell, Command Prompt, or Bash) is in the project folder:
-```powershell
-cd d:\projects\dc1
-```
-
-### Step 2: Build & Start the Containers
-Run Docker Compose in detached mode (`-d` runs in background; `--build` compiles your Dockerfile):
-```bash
-docker-compose up -d --build
-```
-
-> **What Docker is doing here:**
-> 1. Reads `docker-compose.yml`.
-> 2. Builds the `web` container using `Dockerfile` (installs `pdo_mysql` into PHP 7.2).
-> 3. Downloads `mysql:8.0` image and creates an isolated database container.
-> 4. Creates a private virtual network (`cyber_net`) so PHP can speak directly to MySQL using the hostname `db`.
-> 5. Mounts `sql/init.sql` so the `saved_news` table is created automatically!
-
----
-
-### Step 3: Verify Containers are Running
-Run:
-```bash
-docker-compose ps
-```
-You will see three running containers:
-- `cyber_php_app` &mdash; listening on port `8080` (maps to internal Apache port 80).
-- `cyber_mysql_db` &mdash; listening on port `3307` (maps to internal MySQL port 3306).
-- `cyber_phpmyadmin` &mdash; listening on port `8081` (maps to internal phpMyAdmin port 80).
-
----
-
-### Step 4: Open the Applications in Your Browser
-
-1. **Main PHP 7.2 Web App:**
-   ```text
-   http://localhost:8080
-   ```
-   - Click **"STORE TO DB"** on any news card on Page 1.
-   - Navigate to **"02 // DATABASE VAULT"** (`http://localhost:8080/saved.php`) to see the news stored inside MySQL!
-
-2. **phpMyAdmin Database GUI:**
-   ```text
-   http://localhost:8081
-   ```
-   - **Server:** `db`
-   - **Username:** `root`
-   - **Password:** `cyberpass123`
-   - **Database:** `news_db`
-   *(Auto-login is configured via environment variables, so it logs you in automatically!)*
-
-
----
-
-## 🎓 Essential Docker Commands for Beginners
-
-Here are the commands you should practice to learn Docker:
-
-### 1. View Live Logs
-To monitor what the PHP web container is doing in real-time:
-```bash
-docker-compose logs -f web
-```
-*(Press `Ctrl + C` to exit logs)*
-
-To check MySQL logs:
-```bash
-docker-compose logs -f db
+├── logo.jfif                 # Primary DeshWire branding logo
+├── Dockerfile                # Standalone PHP 7.2 Apache container configuration
+├── docker-compose.yml        # Service definition (maps port 8080 -> 80)
+├── .dockerignore             # Excludes cache and development files from image builds
+├── README.md                 # Project documentation & operational guide
+└── src/                      # Production application root
+    ├── logo.jfif             # Web asset: Navbar logo & touch icon
+    ├── .htaccess             # Apache mod_rewrite rules, security headers & caching
+    ├── config.php            # News sources registry, categories & timezone settings
+    ├── api_loader.php        # curl_multi parallel aggregator & media enrichment
+    ├── card_template.php     # Semantic HTML news card renderer with Schema microdata
+    ├── header.php            # SEO/AEO metadata, OpenGraph, JSON-LD & responsive navbar
+    ├── footer.php            # Dynamic footer, quick-scan briefing modal & scripts
+    ├── index.php             # Main entry point (SSR pre-rendering + AJAX endpoint)
+    ├── sitemap.php           # Dynamic XML sitemap generator
+    └── cache/                # Auto-managed ephemeral cache directory (5-min TTL)
 ```
 
 ---
 
-### 2. Enter the PHP Container (Interactive Terminal)
-You can enter inside the running PHP 7.2 container just like SSHing into a Linux server:
-```bash
-docker exec -it cyber_php_app bash
+## 🔌 REST / AJAX Endpoint API
+
+DeshWire provides a built-in JSON API endpoint that powers its asynchronous pagination and can be integrated into external services:
+
+```http
+GET /?ajax_news=1&category={category}&source={source}&page={page}&reload={0|1}
 ```
-Inside the container, try running:
-```bash
-php -v
-php -m | grep pdo
-cat /etc/os-release
-exit
+
+### Parameters
+
+| Parameter | Type | Default | Description |
+| :--- | :--- | :--- | :--- |
+| `ajax_news` | `int` | `1` | Triggers the JSON API output mode. |
+| `category` | `string` | `all` | Filter by category: `all`, `srilanka`, `world`, or `tech`. |
+| `source` | `string` | `all` | Filter by specific source key (e.g. `theisland`, `aljazeera`, `esana`). |
+| `page` | `int` | `1` | Pagination page number (18 articles per batch). |
+| `reload` | `int` | `0` | Pass `1` to bypass file cache and force fresh cURL fetch. |
+
+### Sample Response
+```json
+{
+  "success": true,
+  "category": "srilanka",
+  "source": "theisland",
+  "page": 1,
+  "count": 18,
+  "total": 45,
+  "has_more": true,
+  "sources_active": 1,
+  "sources_total": 1,
+  "html": "<article class=\"story-card\" id=\"card-theisland_...\">...</article>"
+}
 ```
 
 ---
 
-### 3. Connect Directly to MySQL via Terminal CLI
-To query the database directly inside the MySQL container:
-```bash
-docker exec -it cyber_mysql_db mysql -u root -pcyberpass123 news_db
+## ⚙️ Adding a New News Source
+
+Adding a new RSS, Atom, or REST feed to DeshWire takes just a few lines of code in [src/config.php](file:///d:/projects/dc1/src/config.php):
+
+```php
+'mysource' => [
+    'name'     => 'My Publication Name',
+    'short'    => 'MyPub',
+    'category' => 'world',          // 'srilanka', 'world', or 'tech'
+    'type'     => 'rss',            // 'rss' (handles RSS/Atom/RDF) or custom parser
+    'url'      => 'https://example.com/rss.xml',
+    'lang'     => 'en',             // 'en' or 'si'
+    'color'    => '#0284c7',        // Hex accent color for badge
+],
 ```
-Inside the MySQL prompt, run:
-```sql
-SHOW TABLES;
-SELECT id, title, created_at FROM saved_news;
-EXIT;
-```
+
+If the feed lacks image enclosures, add `'mysource'` to the `enrichMissingArticleMedia()` list in [src/api_loader.php](file:///d:/projects/dc1/src/api_loader.php) to automatically enable OpenGraph image recovery.
 
 ---
 
-### 4. Live Code Editing (No Rebuild Needed!)
-In `docker-compose.yml`, we specified:
-```yaml
-volumes:
-  - ./src:/var/www/html
-```
-This is called a **Bind Mount**. Any change you make to any `.php` or `.css` file inside the local `src/` folder on your computer updates **instantly** in the browser upon refresh without needing to rebuild or restart Docker!
+## 🔒 Security & Privacy
+
+- **No Cookies or User Tracking:** DeshWire stores zero personal information or tracking cookies.
+- **Content Security:** All external article links open in new tabs with `rel="noopener noreferrer"`.
+- **Sanitized Output:** All scraped strings pass through `htmlspecialchars()` and UTF-8 encoding filters to prevent XSS.
 
 ---
 
-### 5. Stopping the Containers
-To stop the containers when you are done:
-```bash
-docker-compose down
-```
-*(Your saved database records are preserved safely in the Docker named volume `db_data`)*
+## 📄 License
 
----
+This project is open-source under the [MIT License](LICENSE). 
 
-### 6. Completely Reset / Wipe the Database
-If you want to clear all data and start completely fresh:
-```bash
-docker-compose down -v
-```
-*(The `-v` flag deletes the database volume)*
-
----
-
-## 💡 Important Docker Concepts Explained
-
-| Concept | Explanation |
-| :--- | :--- |
-| **Image** | The blueprint/recipe (e.g., `php:7.2-apache`). Immutable template. |
-| **Container** | A running instance of an image (like a lightweight virtual computer). |
-| **Port Mapping (`8080:80`)** | Forwards traffic from your host computer port `8080` to container port `80`. |
-| **Volume (`db_data`)** | Persistent storage outside the container filesystem so database data survives restarts. |
-| **Network (`cyber_net`)** | Automatic DNS resolution allows PHP to reach MySQL using `host="db"` rather than hardcoded IP addresses. |
-| **`mysql_native_password`** | PHP 7.2 was released before MySQL 8.0's new `caching_sha2_password` authentication algorithm. The flag `--default-authentication-plugin=mysql_native_password` ensures smooth compatibility! |
+*All news content, headlines, summaries, and associated imagery belong to their respective publishers and copyright owners.*
