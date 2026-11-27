@@ -1,0 +1,1444 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>MIT Technology Review</title>
+	<atom:link href="https://www.technologyreview.com/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.technologyreview.com</link>
+	<description></description>
+	<lastBuildDate>Thu, 26 Nov 2026 12:40:30 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.1.5</generator>
+
+<image>
+	<url>https://wp.technologyreview.com/wp-content/uploads/2024/09/cropped-TR-Logo-Block-Centered-R.png?w=32</url>
+	<title>MIT Technology Review</title>
+	<link>https://www.technologyreview.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+<site xmlns="com-wordpress:feed-additions:1">172986898</site>	<item>
+		<title>The Download: Better bionic hands and AI’s natural-gas boom</title>
+		<link>https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/</link>
+		
+		<dc:creator><![CDATA[Thomas Macaulay]]></dc:creator>
+		<pubDate>Thu, 26 Nov 2026 13:10:00 +0000</pubDate>
+				<category><![CDATA[The Download]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1149934</guid>
+
+					<description><![CDATA[This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The next generation of bionic hands is here—and they can feel Avi Davidson lost his left hand as a teenager. Since then, he&#8217;s cycled through a few prosthetics. But his latest&#8230;]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><em>This is today&#8217;s edition of </em><a href="https://forms.technologyreview.com/newsletters/briefing-the-download/?_ga=2.179569122.736533416.1649661040-405833893.1649413289"><em>The Download</em></a>,<em> our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology.</em></p>
+
+
+
+<h3 class="wp-block-heading"><strong>The next generation of bionic hands is here—and they can feel</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Avi Davidson lost his left hand as a teenager. Since then, he&#8217;s cycled through a few prosthetics. But his latest is different—it&#8217;s wired up to nerves in his forearm and allows him to feel pressure. For the first time in years, he can handle delicate objects like grapes, eggs, or a loved one&#8217;s hand.</p>
+
+
+
+<p class="wp-block-paragraph">Davidson is the ninth person to have this experimental device implanted, but he&#8217;s the first to take it home and use it independently. Researchers hope his experiences will reveal how useful the technology really is in day-to-day life, and how it might affect his brain and nervous system.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">Find out how a new generation of prosthetics is learning to feel</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><em>—Jessica Hamzelou</em></p>
+
+
+
+<h3 class="wp-block-heading"><strong>How data centers are driving a US natural-gas boom</strong></h3>
+
+
+
+<p class="wp-block-paragraph"><em>— Casey Crownhart</em></p>
+
+
+
+<p class="wp-block-paragraph">In May 2025, my colleague David Rotman wrote about how AI could <a href="https://www.technologyreview.com/2025/05/20/1116272/ai-natural-gas-data-centers-energy-power-plants/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">keep us dependent on natural gas</a>. Just 18 months later, I&#8217;ve lost count of how many times he&#8217;s been proven right.</p>
+
+
+
+<p class="wp-block-paragraph">Just one example: Plans for the Meta data center in Louisiana that David focused on have expanded, and the local utility went from three planned natural-gas plants to 10. Meanwhile, Meta&#8217;s emissions are up 45% over last year&#8217;s.</p>
+
+
+
+<p class="wp-block-paragraph">Across the US, natural gas has become the default to meet exploding power demand. <a href="https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">Here’s what that means for the future of the grid</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*"><strong>This story</strong></a> <strong>is from The Spark, our weekly climate tech newsletter.</strong> <a href="https://forms.technologyreview.com/newsletters/climate-energy-the-spark/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*"><strong>Sign up</strong></a> <strong>to receive it in your inbox every Wednesday.</strong></p>
+
+
+
+<p class="has-medium-font-size wp-block-paragraph"><strong>The must-reads</strong></p>
+
+
+
+<p class="wp-block-paragraph"><em>I’ve combed the internet to find you today’s most fun/important/scary/fascinating stories about technology.</em></p>
+
+
+
+<p class="wp-block-paragraph"><strong>1 SpaceX has won approval to launch 1 million data center satellites<br></strong>The FCC says they&#8217;ll help meet AI computing demand. (<a href="https://www.reuters.com/business/media-telecom/us-authorizes-spacex-deploy-1-million-satellites-data-centers-space-2026-11-25/">Reuters</a> $)<br><em>+ But they could overcrowd the orbit and obscure the stars.</em> (<a href="https://www.bloomberg.com/news/articles/2026-11-25/spacex-receives-government-approval-to-launch-space-data-centers">Bloomberg</a> $)<br><em>+ SpaceX must start deploying them by 2033 under its license.</em> (<a href="https://www.bbc.co.uk/news/articles/cwp836l8n1jgo">BBC</a>)<br><em>+ Europe has opened a megafactory to build a Starlink rival.</em> (<a href="https://www.cnbc.com/2026/11/26/starlink-satellites-aerospacelab-factory-belgium.html">CNBC</a>)<br><em>+ Can data centers really work in orbit?</em> (<a href="https://www.technologyreview.com/2026/04/03/1135073/four-things-wed-need-to-put-data-centers-in-space/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">MIT Technology Review</a>)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>2 The US Army just blew up nearly five tons of unstable explosives<br></strong>The EPA reports ‘zero’ airborne lead following the detonation. (<a href="https://www.theverge.com/science/1042109/us-army-detonation-lead-azide-explosives-iowa-ammunition-plant">Verge</a>)<br> + <em>Scientists are now testing soil and water for contamination.</em> (<a href="https://www.wired.com/story/iowa-lead-detonation-real-monitoring-work-begins/">Wired</a> $)<br> + <em>Officials were criticized for poor communication beforehand.</em> (<a href="https://www.axios.com/2026/11/25/iowa-army-lead-detonation">Axios</a>)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>3 Earth just had its first six-day streak above 2°C<br></strong>Scientists say it’s an early warning of what&#8217;s to come. (<a href="https://www.theguardian.com/environment/2026/nov/25/world-six-consecutive-days-2c-above-preindustrial-levels-first-time">Guardian</a>)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>4 Ukraine has claimed the first-ever laser takedown of a jet drone</strong><br>Its Blysk laser downed a Russian kamikaze drone. (<a href="https://www.bloomberg.com/news/articles/2026-11-26/ukraine-says-it-downed-jet-drone-with-laser-for-first-time">Bloomberg</a> $)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>5 Neuralink has won approval for a brain-implant trial in ALS patients<br></strong>It&#8217;s the final stage of testing before seeking market clearance. (<a href="https://gizmodo.com/neuralink-obtains-fda-approval-for-als-brain-implant-trial-2000845737">Gizmodo</a>)<br><em>+ China is racing to catch up in brain-computer interfaces.</em> (<a href="https://www.scmp.com/business/china-business/article/3375858/china-pushes-brain-computer-interface-breakthroughs-neuralink-advances-towards-market">SCMP</a>)<br><em>+ A BCI gave a man with ALS his voice back.</em> (<a href="https://www.technologyreview.com/2026/06/15/1138953/man-als-first-power-user-brain-implant-speak-bci/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">MIT Technology Review</a>)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>6 Hackers have breached the US Treasury&#8217;s financial crime watchdog<br></strong>It&#8217;s taken systems used to report money laundering offline. (<a href="https://www.ft.com/content/43aa7321-2a95-463c-8cb9-77fcc7e39291?syn-25a6b1a6=1">FT</a> $)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>7 Bankrupt startup Character.ai wants to sell millions of user chats<br></strong>42 attorneys general are trying to block the sale. (<a href="https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/">TechCrunch</a>)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>8 The hunt for dark matter is getting weirder</strong><br>Scientists are using levitating magnets and nuclear clocks. (<a href="https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/">Quanta</a>)<br><em>+ Dark matter&#8217;s hiding places keep growing.</em> (<a href="https://www.technologyreview.com/2026/06/18/1138755/search-for-dark-matter-blown-wide-open/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">MIT Technology Review</a>)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>9 Scientists used seabird spies to track ships that had gone dark<br></strong>Recorders on the birds detected ships with trackers off. (<a href="https://www.404media.co/the-birds-are-listening-scientists-used-seabirds-to-track-hidden-ships/">404 Media</a>)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>10 This Thanksgiving, AI is becoming a popular sous-chef<br></strong>But food bloggers say its recipes are often &#8220;total nonsense.&#8221; (<a href="https://www.axios.com/2026/11/26/ai-thanksgiving-meals-chefs">Axios</a>)</p>
+
+
+
+<p class="has-medium-font-size wp-block-paragraph"><strong>Quote of the day</strong></p>
+
+
+
+<h2 class="wp-block-heading"><strong>“Hey, by the way, this might be the last time we see each other—potentially, probably not, but maybe—because of AI.”</strong></h2>
+
+
+
+<p class="wp-block-paragraph">—Daniel Kokotajlo, former OpenAI researcher and author of the &#8220;AI 2027&#8221; forecast, <a href="https://www.nytimes.com/2026/11/25/technology/thanksgiving-ai-doom-family.html">tells The New York Times</a> how he plans to bring up AI extinction risks with his wife’s family this Thanksgiving.</p>
+
+
+
+<p class="has-medium-font-size wp-block-paragraph"><strong>One more thing</strong></p>
+
+
+<div class="wp-block-image">
+<figure class="wp-block-image size-large"><img fetchpriority="high" decoding="async" width="3000" height="1688" src="https://wp.technologyreview.com/wp-content/uploads/2026/08/vincentkilbride-mit-technology-review-ai-puzzles.jpg?w=840" alt="An AI surrounded by puzzles with a look of distress on its digital face" class="wp-image-1142915" srcset="https://wp.technologyreview.com/wp-content/uploads/2026/08/vincentkilbride-mit-technology-review-ai-puzzles.jpg 3000w, https://wp.technologyreview.com/wp-content/uploads/2026/08/vincentkilbride-mit-technology-review-ai-puzzles.jpg?resize=300,169 300w, https://wp.technologyreview.com/wp-content/uploads/2026/08/vincentkilbride-mit-technology-review-ai-puzzles.jpg?resize=768,432 768w, https://wp.technologyreview.com/wp-content/uploads/2026/08/vincentkilbride-mit-technology-review-ai-puzzles.jpg?resize=1536,864 1536w, https://wp.technologyreview.com/wp-content/uploads/2026/08/vincentkilbride-mit-technology-review-ai-puzzles.jpg?resize=2048,1152 2048w" sizes="(max-width: 3000px) 100vw, 3000px" /><div class="image-credit">VINCENT KILBRIDE</div>
+</figure>
+</div>
+
+
+<h4 class="wp-block-heading"><strong><br></strong><strong>AI models flub these intelligence tests. Can you fare any better?</strong></h4>
+
+
+
+<p class="wp-block-paragraph"><br>Judged purely on its puzzling skills, AI is improving a lot—and quickly. In late 2024, even the best models could figure out only 18% of the infamous New York Times Connections puzzles; by early 2025, some could solve them nearly perfectly.</p>
+
+
+
+<p class="wp-block-paragraph">But puzzles do more than highlight AI&#8217;s progress. Seeing where models succeed and fail, and where humans still beat them, offers a window into the technology&#8217;s strengths and weaknesses.</p>
+
+
+
+<p class="wp-block-paragraph">We&#8217;ve gathered seven puzzles that have stumped models. <a href="https://www.technologyreview.com/2026/08/26/1141952/puzzles-ai-models-flub-these-tests/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">Try them yourself to find out whether you can outsmart AI</a>.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph"><em>—Grace Huckins</em></p>
+
+
+
+<p class="has-medium-font-size wp-block-paragraph"><strong>We can still have nice things</strong></p>
+
+
+
+<p class="wp-block-paragraph"><em>A place for comfort, fun, and distraction to brighten up your day. (Got any ideas?</em> <a href="mailto:thomas.macaulay@technologyreview.com"><em>Drop me a line</em></a><em>.)</em></p>
+
+
+
+<p class="wp-block-paragraph">+ Fly across the universe in this <a href="https://www.youreyesinspace.com/?lang=en&amp;utm_source=reddit&amp;utm_campaign=iib">interactive map of space</a>.<br>+ A film industry analyst has produced a <a href="https://stephenfollows.com/p/how-many-shots-are-in-the-average">fascinating, data-driven look</a> at movie shots and cuts.<br>+ They say F1 cars corner like they&#8217;re on rails, so Red Bull Racing put one on <a href="https://www.youtube.com/watch?v=zu759oT11eE">an actual railway line</a>.<br>+ Travel like 007 with <a href="https://licencetolocate.com/">License to Locate</a>, which maps every James Bond filming location, from Jamaica to Venice.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1149934</post-id>	</item>
+		<item>
+		<title>The next generation of bionic hands is here—and they can feel</title>
+		<link>https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/</link>
+		
+		<dc:creator><![CDATA[Jessica Hamzelou]]></dc:creator>
+		<pubDate>Thu, 26 Nov 2026 09:59:00 +0000</pubDate>
+				<category><![CDATA[Biotechnology and health]]></category>
+		<category><![CDATA[App]]></category>
+		<category><![CDATA[Summary]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1149923</guid>
+
+					<description><![CDATA[Avi Davidson lost his left hand as a teenager. Since then, he’s cycled through a few prosthetics. But his latest is different—it’s wired up to nerves in the upper part of his forearm and allows him to feel pressure. For the first time in years, he can use his left limb to handle delicate objects&#8230;]]></description>
+										<content:encoded><![CDATA[<div data-chronoton-summary="&lt;ul&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;A bionic hand that can feel:&lt;/strong&gt; Avi Davidson, a 33-year-old trauma therapist who lost his hand at 16, is the first person to take home and independently use an experimental prosthetic wired directly to his nerves—letting him feel pressure well enough to crack an egg and make an omelet.&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;Surgery involving a nail gun for nerves:&lt;/strong&gt; Connecting the device required firing 100-needle electrode arrays into Davidson&#039;s arm nerves using a compressed-air gun, since nerves are too floppy for conventional implantation.&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;Phantom wrist strain in a hand with no tendons:&lt;/strong&gt; Davidson experiences what feels like wrist stiffness in his bionic arm—and relieves it by stretching the prosthetic fingers. Researchers admit this &quot;makes no sense physiologically&quot; and suspect it reflects how the hand is still mapped in his brain.&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;Helping others, not himself:&lt;/strong&gt; Davidson won&#039;t keep the device forever and isn&#039;t compensated. &quot;I wanted to help push the technology forward,&quot; he says, knowing someone else will eventually benefit more than he does&lt;/li&gt;&lt;/ul&gt;" data-chronoton-post-id="1149923" data-chronoton-expand-collapse="1" data-chronoton-analytics-enabled="1"></div>
+
+
+<p class="wp-block-paragraph">Avi Davidson lost his left hand as a teenager. Since then, he’s cycled through a few prosthetics. But his latest is different—it’s wired up to nerves in the upper part of his forearm and allows him to feel pressure. For the first time in years, he can use his left limb to handle delicate objects like grapes, eggs, and a loved one’s hand.</p>
+
+
+
+<p class="wp-block-paragraph">Davidson, who is taking part in a clinical trial run by the University of Utah, is the ninth person to have this experimental device implanted in his arm. But he’s the first to take it home and use it independently.</p>
+
+
+
+
+
+<p class="wp-block-paragraph">The hand is part of the bionic <a href="https://www.darpa.mil/about/innovation-timeline/revolutionizing-prosthetics">LUKE</a> arm, named after Luke Skywalker of <em>Star Wars</em>, who was fitted with <a href="https://www.youtube.com/watch?v=26T0dbXh5GQ">a lifelike prosthetic</a> arm after <a href="https://www.youtube.com/watch?v=GLheiLGZ1k8">his own was light-sabered off</a>. The arm was developed <a href="https://journals.sagepub.com/doi/10.1177/0309364613506914">in the 2000s</a>, <a href="https://www.research.va.gov/research_in_action/The-LUKE-DEKA-advanced-prosthetic-arm.cfm">initially trialed in 2014</a>, and approved by the FDA that same year. The trial that Davidson is enrolled in isn’t so focused on the arm itself but on a new way to connect it to a person’s nervous system. The connection allows users to control movements and receive feedback about how much pressure they’re applying.</p>
+
+
+
+<p class="wp-block-paragraph">Researchers hope that Davidson’s experiences will help them answer some long-standing questions about the technology, including how useful it really is in day-to-day life. They want to know when the device is helpful and where it might fail. They also want to learn how it might affect Davidson’s well-being as well as his brain and nervous system.</p>
+
+
+
+<h3 class="wp-block-heading">The loss of a limb</h3>
+
+
+
+<p class="wp-block-paragraph">In 2009, when he was 16, Davidson climbed a telephone pole to get the best shot of a sunset. “I climbed about 35 feet up,” he recalls. But he lost his footing as he tried to descend. He grabbed for a wire, which ended up electrocuting him, before he fell to the ground.</p>
+
+
+
+<p class="wp-block-paragraph">The accident resulted in second- and third-degree burns over 37% of his body, says Davidson, “and I broke my back in approximately 50 separate locations.” He also broke eight ribs, and his spinal cord was severed. He’s pretty sure he broke his left wrist, too. But around 10 days later, his left hand—his dominant hand, and the one he’d grabbed the wire with—had started to develop gangrene. It was amputated.</p>
+
+
+
+<p class="wp-block-paragraph">Davidson was ultimately in a coma for around a month. “Once I woke up, they explained to me: You’re paralyzed, you’re never going to walk again, and also, we took your left hand,” he recalls. “A bit of an inconvenience at 16, to say the least.”</p>
+
+
+
+<p class="wp-block-paragraph">Davidson, now 33 and a trauma therapist, went on to have physical therapy and adjusted to life in his changed body. He’s tried a range of prosthetic hands. The first one, which he received a year and a half after his injury, was a basic hook that allowed him to pick things up. It wasn’t fancy, but it gave him “a psychological feeling of returning to being whole,” he says.</p>
+
+
+
+<p class="wp-block-paragraph">The hands he’s tried since have been more advanced—some have allowed him to control individual fingers with muscle movements, for example. Some have been covered by his medical insurance, which allows for replacements around every five years, he says. Others he’s had to buy himself. He bought his third prosthetic hand, for example, from eBay. “It’s funny to think I bought a secondhand second hand,” he says.</p>
+
+
+
+<h3 class="wp-block-heading"><strong>New connections</strong></h3>
+
+
+
+<p class="wp-block-paragraph">A chance encounter with a scientist at a supermarket introduced Davidson to the research team at the University of Utah, which specialized in researching devices that plug into the body. Since 2013, the team had been running a trial of a system that could connect with the nerves of a residual limb, allowing an amputee to control a bionic one. Davidson turned out to be an ideal candidate, says Jake George, director of the university’s <a href="https://neurorobotics.ece.utah.edu/">neurorobotics lab</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Davidson, who was keen to take part, first had to undergo what George describes as “pretty extensive” physical and psychological evaluations. Not only did he have to be well enough for surgery, but the team also scanned his brain to make sure that he still had a mental representation of his left hand—suggesting he’d be able to move a bionic one. They also ran tests to check that the nerves in his arm were working.</p>
+
+
+
+
+
+<p class="wp-block-paragraph">A therapist evaluated Davidson’s motivations for taking part in the trial. “Our patients aren’t being compensated, they don’t get to keep the device, and they go through two surgeries—the surgery to get it in and the surgery to take it out,” says George. “Avi’s doing this because he wants to help others.”</p>
+
+
+
+<p class="wp-block-paragraph">In late January of this year, Davidson flew from Florida to Utah to undergo his first surgery. It was a fairly complicated procedure involving engineers as well as a full surgical team. “We [researchers] stand in the back of the room and basically answer the question when the surgeon asks, ‘Where do I put the damn thing?’” says George. The surgeon exposed three nerves in Davidson’s arm and implanted an electrode array containing 100 needles in each one.</p>
+
+
+
+<p class="wp-block-paragraph">Nerves are floppy, so pushing electrodes into them doesn’t do much, says George. Instead, the team connected the electrodes to the nerves using what he describes as a “compressed-air gun.” “You shoot the grid of needles into the nerve at a very, very high velocity,” he says.</p>
+
+
+
+<p class="wp-block-paragraph">The team also inserted 24 electrodes into the muscles around the nerves. Wires for each of the nerve arrays and for pairs of muscle electrodes were left protruding from Davidson’s skin. After the surgery, he was offered some time to recover. “By day two, I’m like ‘No, let’s get me on the machines,’” he says.</p>
+
+
+<div class="wp-block-image">
+<figure class="wp-block-image size-large"><img decoding="async" width="3000" height="1688" src="https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_ProsetheticHand_Embed1.jpg?w=840" alt="Avi Davidson tests his new prosthetic hand." class="wp-image-1149698" srcset="https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_ProsetheticHand_Embed1.jpg 3000w, https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_ProsetheticHand_Embed1.jpg?resize=300,169 300w, https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_ProsetheticHand_Embed1.jpg?resize=768,432 768w, https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_ProsetheticHand_Embed1.jpg?resize=1536,864 1536w, https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_ProsetheticHand_Embed1.jpg?resize=2048,1152 2048w" sizes="(max-width: 3000px) 100vw, 3000px" /><div class="image-credit">COURTESY OF AVI DAVIDSON</div>
+</figure>
+</div>
+
+
+<p class="wp-block-paragraph">That next step involved training a computer system to essentially translate the electrical activity in Davidson’s nerves into signals for bionic hand and wrist movements.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">To get it up and running, the team had to train the device in two directions. The first involved converting nerve activity into hand, wrist, and finger movements. The researchers did this by listening in on the signals collected from the hundreds of electrical connection points in Davidson’s arm while he thought about various movements. That part was easy, says George: “It takes a matter of about five minutes.”&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">The second direction—linking the electrodes to sensations felt by the prosthetic—is much more time-consuming. Team members would stimulate each of the electrode connection points in turn, asking Davidson if he felt anything. They’d then turn up the signal at each of those points to see the effect. “It’s like a three-day process,” says George.</p>
+
+
+
+<h3 class="wp-block-heading">Becoming bionic</h3>
+
+
+
+<p class="wp-block-paragraph">Davidson’s wires have since been connected and simplified, says George, who describes the process as “more or less like plugging in an HDMI cord or a USB-C cord.” When he wants to use his prosthetic, Davidson must first put it on, connect it to the wires, and then initiate it using a small computer.</p>
+
+
+
+<p class="wp-block-paragraph">He’s also had to undergo extensive physical therapy to learn how to control the hand. After all, it’s nothing like the prostheses he’s used in the past. “It’s almost like learning a different language with this kind of technology,” says Leanne Seckinger, an occupational therapist at the University of Utah Health System, who works with Davidson.</p>
+
+
+
+<p class="wp-block-paragraph">At first, she and Davidson worked on learning to hold and stabilize objects. They focused on Davidson’s personal goals—he wanted to be able to cook at home, so the pair worked on strategies to hold and manipulate utensils, prepare and chop ingredients, and carry plates and bowls. “He was able to crack an egg,” says Seckinger. “He made an omelet.”</p>
+
+
+
+
+
+<p class="wp-block-paragraph">Davidson has been using the hand at home since July 10, and he has noticed improvements. At first it took him a few minutes to write his name; now he can manage it in seconds. “The things I’m able to do with it now are tremendous, comparatively to where I was at initially,” he says.&nbsp;&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Today, he says, he wears the hand around six days a week. He changes the batteries once or twice during the day and takes it off overnight. It’s heavy, weighing in at around five pounds, he says.</p>
+
+
+
+<p class="wp-block-paragraph">The hand can be useful, but it has also proved surprising. Sometimes, Davidson feels pain in it. This could be what’s known as “phantom pain”—a symptom experienced by some people who have lost a limb.</p>
+
+
+
+<p class="wp-block-paragraph">Curiously, he also says he experiences wrist strain. Davidson says he’s been getting a stiffness in his prosthetic wrist similar to what he experiences when he’s been typing for a long time with his flesh-and-blood right hand. He’s also realized that he can relieve the tension by pulling the bionic fingers back to stretch out his prosthetic wrist. “It’s weird,” he says.</p>
+
+
+
+<p class="wp-block-paragraph">The phenomenon “makes no sense physiologically,” says Chris Duncan, a rehabilitation doctor and chief medical officer at BIOS, a neurotechnology company that is supporting the trial. Stretching a typical hand pulls on tendons that extend down the forearm. There aren’t any tendons in a bionic arm—Davidson’s “stretches” are just moving actuators, says Duncan. He doesn’t know why it’s helpful but suspects it might have something to do with how the hand is represented in his mind. “What Avi’s experiencing is kind of like uncharted territory, honestly,” he says.</p>
+
+
+
+<p class="wp-block-paragraph">The research team is currently planning a bigger study and hopes to get the two-way sensation device approved by the FDA so that it can be covered by health insurance. “They need to understand that this is a useful new technological paradigm that will bring value to patients,” says Duncan. Team members also hope the technology will allow users to operate other devices, such as remote controls and wheelchairs.</p>
+
+
+
+<p class="wp-block-paragraph">Davidson will have his implants and the hand for a couple more months at least. But the trial was designed to run for “at least” one year, and that year will be up by the end of January 2027. “I’m not quite sure what happens after that,” he says.</p>
+
+
+
+<p class="wp-block-paragraph">George hopes the trial could be extended, but that will depend on funding. “From our perspective, we’d like to go as long as we can,” he says. “We don’t want to leave Avi without support.”</p>
+
+
+
+<p class="wp-block-paragraph">Davidson isn’t too worried about what comes next, though. “I went into this knowing that this was not something that I get to keep,” he says. “I am not going to benefit from this … I wanted to be a part of this in the context of being able to help push the technology forward.”</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1149923</post-id>	</item>
+		<item>
+		<title>How data centers are driving a US natural-gas boom</title>
+		<link>https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/</link>
+		
+		<dc:creator><![CDATA[Casey Crownhart]]></dc:creator>
+		<pubDate>Wed, 25 Nov 2026 17:00:00 +0000</pubDate>
+				<category><![CDATA[Climate change and energy]]></category>
+		<category><![CDATA[App]]></category>
+		<category><![CDATA[Summary]]></category>
+		<category><![CDATA[The Spark]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1149836</guid>
+
+					<description><![CDATA[In May 2025, my colleague David Rotman wrote a feature story describing how AI could keep us dependent on natural gas. Just 18 months later, I’ve lost count of how many times he’s already been proved right. Sure, it’s technically possible to meet the world’s rising electricity demand with other power sources, including renewables like&#8230;]]></description>
+										<content:encoded><![CDATA[<div data-chronoton-summary="&lt;ul&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;Data centers are fueling a natural-gas surge:&lt;/strong&gt; Natural gas has essentially become America&#039;s default electricity solution to meet rising demand, including from data centers. Nearly half the capacity of new proposals in the country&#039;s largest grid came from gas plants.&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;Big tech&#039;s emissions are climbing fast:&lt;/strong&gt; Meta&#039;s greenhouse-gas emissions jumped 45% in a single year — outpacing Google, Amazon, and Microsoft — and the company is quietly reconsidering its 2030 net-zero commitment.&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;Companies are building their own power plants:&lt;/strong&gt; Unable to wait for grid connections, data center developers have proposed over 100 off-grid gas facilities since early 2025, with combined capacity more than double California&#039;s peak electricity demand.&lt;/li&gt;&lt;/ul&gt;" data-chronoton-post-id="1149836" data-chronoton-expand-collapse="1" data-chronoton-analytics-enabled="1"></div>
+
+
+<p class="wp-block-paragraph">In May 2025, my colleague David Rotman wrote a <a href="https://www.technologyreview.com/2025/05/20/1116272/ai-natural-gas-data-centers-energy-power-plants/" target="_blank" rel="noopener">feature story</a> describing how AI could keep us dependent on natural gas. Just 18 months later, I’ve lost count of how many times he’s already been proved right.</p>
+
+
+
+<p class="wp-block-paragraph">Sure, it’s technically possible to meet the world’s rising electricity demand with other power sources, including renewables like wind and solar supported by batteries. But the reality in the US so far is that the data center boom is helping to fuel a massive natural-gas resurgence.</p>
+
+
+
+<p class="wp-block-paragraph">Just one example: Plans for the Meta data center in Louisiana that David focused on in his story have expanded, and its power needs have too. The local utility went from three planned natural-gas plants to <a href="https://www.eenews.net/articles/meta-plans-7-new-gas-plants-to-power-massive-louisiana-data-center/" target="_blank" rel="noopener">10</a>. And as I wrote in a new story this week, data center developers are now looking beyond the grid and planning to build their own <a href="https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/" target="_blank" rel="noopener">off-grid gas power plants</a>. How did we get here? </p>
+
+
+
+<p class="wp-block-paragraph">If you want to understand the future of the grid, one way to do it is by looking at interconnection queues—lists of power plants that have requested a connection to the system. In recent years these queues have been dominated by renewables like wind and solar power, which are generally the cheapest way to build new energy capacity today.</p>
+
+
+
+<p class="wp-block-paragraph">But there’s been a shift in some places, particularly for PJM, the country’s largest power grid operator, which covers parts of 13 states in an area stretching from Illinois to Washington, DC. PJM has seen a major uptick in natural-gas proposals. In August, the operator <a href="https://insidelines.pjm.com/over-700-new-generation-projects-accepted-into-first-cycle-of-reformed-interconnection-process/" target="_blank" rel="noopener">announced</a> that it had accepted proposals for 715 total projects with a capacity of over 200 gigawatts to join its queue. Nearly half that total capacity represented natural-gas plants.</p>
+
+
+
+<p class="wp-block-paragraph">If all the projects in the queue were built, it would increase the fossil-fuel share on PJM’s grid from 61% to 67%, according to an <a href="https://kevinjkircher.com/what-energy-infrastructure-are-people-trying-to-build/" target="_blank" rel="noopener">analysis by Kevin Kircher</a>, an energy modeler and assistant professor of mechanical engineering at Purdue.</p>
+
+
+
+<p class="wp-block-paragraph">PJM’s queue is reflective of a bigger trend across the US. Natural gas is already the single biggest source of electricity in the country, and it has basically become the default to meet exploding power demand.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">This AI-driven rush is already affecting greenhouse-gas emissions for tech companies. Meta’s emissions are up 45% over last year’s, according to the company’s recently released <a href="https://sustainability.atmeta.com/blog/2026/11/19/meta-launches-2026-sustainability-report/" target="_blank" rel="noopener">2026 Sustainability Report</a>. That’s even higher than the jumps from fellow hyperscalers Google (<a href="https://www.axios.com/2026/06/30/google-ai-boom-emissions-power-use" target="_blank" rel="noopener">18%</a>), Amazon (<a href="https://techcrunch.com/2026/07/02/a-warning-sign-about-ais-real-cost-courtesy-of-google-and-amazon/" target="_blank" rel="noopener">16%</a>), and Microsoft (<a href="https://www.esgdive.com/news/microsofts-data-center-expansion-drove-25-emissions-spike-2025-environmental-sustainability-report/825082/" target="_blank" rel="noopener">25%</a>). The company is also “reevaluating” its 2030 goal to reach net-zero emissions, according to the report, though there aren’t details about how or when it might reach a decision there.</p>
+
+
+
+
+
+<p class="wp-block-paragraph">And there’s another tidbit in that Meta report worth noting: The company said that when the grid can’t deliver power “on the necessary timeline,” it will look to other methods, including building its own on-site power generation.</p>
+
+
+
+<p class="wp-block-paragraph">This fits into a related and growing trend that I’ve been tracking recently: Data center developers are looking to bypass long wait times to hook up to the grid by building their own power plants instead.</p>
+
+
+
+<p class="wp-block-paragraph">It’s not new for large industrial facilities to supply their own power. Chemical plants often have natural-gas infrastructure on-site to generate electricity and heat, for example (though they’re generally connected to the grid as well). Mining operations are often remote, requiring an off-grid power source.</p>
+
+
+
+<p class="wp-block-paragraph">But the desire to come online quickly means there could be a massive boom in off-grid power plants for data centers. Over 100 such facilities have been proposed in the US, with a total capacity of 115 gigawatts (that’s more than double the entire peak power demand of California). The vast majority of these sites have been proposed since the beginning of 2025.</p>
+
+
+
+<p class="wp-block-paragraph">There are alternative ways to help meet growing electricity demand: Wind and solar are inexpensive options, and pairing them with batteries could improve their reliability, for example. I’ve also written before about <a href="https://www.technologyreview.com/2026/06/03/1138350/virtual-power-plants-data-centers/" target="_blank" rel="noopener">demand flexibility</a>—efforts to limit power drawn from the grid when demand is high. </p>
+
+
+
+<p class="wp-block-paragraph">Right now, though, the evidence continues to stack up that the AI boom in the US is basically synonymous with a natural-gas boom.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph"><em>This article is from The Spark,</em> MIT Technology Review<em>’s weekly climate newsletter. To receive it in your inbox every Wednesday,</em> <em><a href="https://forms.technologyreview.com/newsletters/climate-energy-the-spark/" target="_blank" rel="noopener">sign up here</a>. </em></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1149836</post-id>	</item>
+		<item>
+		<title>The Download: AI swamping open records, and firefighting for permafrost</title>
+		<link>https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/</link>
+		
+		<dc:creator><![CDATA[Thomas Macaulay]]></dc:creator>
+		<pubDate>Wed, 25 Nov 2026 13:10:00 +0000</pubDate>
+				<category><![CDATA[The Download]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1149808</guid>
+
+					<description><![CDATA[This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is straining America’s open records systems AI has intensified investors&#8217; interest in public records. Over the last few years, venture-backed startups have raised upwards of $100 million to collect data&#8230;]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><em>This is today&#8217;s edition of </em><a href="https://forms.technologyreview.com/newsletters/briefing-the-download/?_ga=2.179569122.736533416.1649661040-405833893.1649413289"><em>The Download</em></a>,<em> our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology.</em></p>
+
+
+
+<h3 class="wp-block-heading"><strong>AI is straining America’s open records systems</strong></h3>
+
+
+
+<p class="wp-block-paragraph">AI has intensified investors&#8217; interest in public records. Over the last few years, venture-backed startups have raised upwards of $100 million to collect data from thousands of agencies and turn it into AI-powered &#8220;signals&#8221; that help businesses sell to governments. At the same time, chatbots are making it easier for individuals to file requests.</p>
+
+
+
+<p class="wp-block-paragraph">As agencies struggle to tell whether they’re dealing with a citizen, a chatbot, or a sales pipeline, some states are passing legislation that makes it easier to deny requests. That could potentially make public offices less transparent.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">Find out how AI is testing the limits of America&#8217;s right to know</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><em>—Matthew King</em></p>
+
+
+
+<h3 class="wp-block-heading"><strong>MIT Technology Review Narrated: Inside the quest to combat Arctic fires and save the planet’s frozen carbon</strong></h3>
+
+
+
+<p class="wp-block-paragraph">In July 2021, a wildfire burned through a forest on the University of Alaska, Fairbanks campus, stripping away the moss and soil insulating the permafrost below. Five years later, we followed researchers into the forest to investigate how fighting fires could help keep that carbon locked in the ground.</p>
+
+
+
+<p class="wp-block-paragraph">Their probe revealed an escalating problem: As climate change fuels more frequent and severe fires, they’re accelerating permafrost thaw and releasing greenhouse gases. Now, researchers are trying to break that cycle. <a href="https://www.technologyreview.com/2026/10/19/1146832/inside-the-quest-to-combat-arctic-fires-and-save-the-planets-frozen-carbon/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">But how much should we spend, and what risks are worth taking?</a></p>
+
+
+
+<p class="wp-block-paragraph"><strong>This is</strong> <a href="https://www.technologyreview.com/2026/10/19/1146832/inside-the-quest-to-combat-arctic-fires-and-save-the-planets-frozen-carbon/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*"><strong>our latest story</strong></a> <strong>to become an MIT Technology Review Narrated podcast, which we publish each week on</strong> <a href="https://open.spotify.com/show/6QefEeY1IKYVn5w6nUV83Y"><strong>Spotify</strong></a> <strong>and</strong> <a href="https://podcasts.apple.com/gb/podcast/mit-technology-review-narrated/id1523584878"><strong>Apple Podcasts</strong></a><strong>. Just navigate to MIT Technology Review Narrated on either platform, and follow us to get all our new content as it’s released.</strong></p>
+
+
+
+<p class="has-medium-font-size wp-block-paragraph"><strong>The must-reads</strong></p>
+
+
+
+<p class="wp-block-paragraph"><em>I’ve combed the internet to find you today’s most fun/important/scary/fascinating stories about technology.</em></p>
+
+
+
+<p class="wp-block-paragraph"><strong>1 Hackers reportedly used an AI tool to breach US spy agencies<br></strong>The tool, Artex, was originally designed for cyber defense. (<a href="https://www.nytimes.com/2026/11/24/us/politics/spy-agencies-computer-network-breaches.html">NYT</a> $)<br><em>+ Sources suggested that China may be behind the attack.</em> (<a href="https://edition.cnn.com/2026/11/24/politics/cia-odni-hack-unclassified-information?utm_content=topic%2Fnews&amp;utm_source=flipboard">CNN</a>)<br><em>+ Officials say it exposed non-classified data.</em> (<a href="https://gizmodo.com/u-s-spying-agencies-reportedly-hacked-2000845088">Gizmodo</a>)<br><em>+ A US financial crimes bureau has also disclosed a breach.</em> (<a href="https://www.theverge.com/policy/1041957/fincen-treasury-cybersecurity-incident">Verge</a>)<br><em>+ AI is making online crimes easier.</em> (<a href="https://www.technologyreview.com/2026/02/12/1132386/ai-already-making-online-swindles-easier/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">MIT Technology Review</a>)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>2 Firms tied to Alice Huang financed $270 million of AI servers in China<br></strong>It&#8217;s unclear whether they contained chips restricted by the US. (<a href="https://www.reuters.com/business/finance/alice-huang-linked-firms-listed-270-million-ai-servers-china-records-show-2026-11-25/">Reuters</a> $)<br><em>&nbsp;+ Chuck Schumer has accused Jensen Huang of export violations.</em> (<a href="https://www.theguardian.com/technology/2026/nov/24/nvidia-jensen-huang-congress">Guardian</a>)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>3 A powerful HIV vaccine may finally be within reach<br></strong>“Super antibodies” blocked diverse strains in monkeys. (<a href="https://www.nature.com/articles/d41586-026-03718-4">Nature</a>)<br><em>+ Yet vaccine hesitancy is on the rise.</em> (<a href="https://www.technologyreview.com/2026/02/20/1133365/measles-cases-rising-vaccine-preventable-infections-mumps-hepatitis-b/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">MIT Technology Review</a>)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>4 China’s Huawei has been convicted of stealing US trade secrets<br></strong>It was found guilty on 10 of 12 counts, including bank fraud. (<a href="https://www.bbc.co.uk/news/articles/cmy49ngydqzpo">BBC</a>)<br><em>+ The DoJ says it also helped Iran surveil protesters.</em> (<a href="https://www.theguardian.com/technology/2026/nov/24/huawei-china-convicted-deceiving-banks-stealing-us-trade-secrets">Guardian</a>)<br><em>+ But it was cleared of the more serious racketeering charge.</em> (<a href="https://www.cnbc.com/2026/11/25/huawei-fraud-trade-trial.html">CNBC</a>)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>5 Data centers have been linked to hundreds of premature deaths<br></strong>The culprit is pollution from connected power plants. (<a href="https://www.newsweek.com/data-centers-linked-to-hundreds-of-premature-us-deaths-12758431">Newsweek</a>)<br><em>+ Data centers are getting their own gas plants. (</em><a href="https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">MIT Technology Review</a>)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>6 Meta insiders warn its AI moderation is causing dangerous mistakes<br></strong>They say the errors could have sweeping political consequences. (<a href="https://www.theguardian.com/technology/2026/nov/25/meta-insiders-concerned-push-to-ai-content-moderation">Guardian</a>)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>7 The ex-OpenAI engineer accused of spying has been freed<br></strong>He’ll wear an ankle monitor after posting a $1 million bond. (<a href="https://www.cnbc.com/2026/11/24/openai-bugging-aflozan-release-saudi.html">CNBC</a>)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>8 An immune-calming pill has healed severe eczema in a clinical trial<br></strong>Over a third of patients saw their symptoms improve. (<a href="https://www.bloomberg.com/news/articles/2026-11-23/kymera-therapeutics-dupixent-rival-succeeds-in-clinical-trial?srnd=phx-industries-health">Bloomberg</a> $)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>9 AI is forcing researchers to reconsider artificial minds<br></strong>Some now think minds may not need bodies after all. (<a href="https://www.newscientist.com/article/2600589-ai-is-forcing-researchers-to-confront-the-possibility-of-artificial-minds/?utm_campaign=RSS%7CNSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS">New Scientist</a> $)<br><em>+ AI consciousness debates are a trap. (</em><a href="https://www.technologyreview.com/2026/08/20/1142571/ai-consciousness-debate-trap/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">MIT Technology Review</a>)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>10 The US Army is about to blow up 10,000 pounds of unstable explosives<br></strong>The old stockpile has become too dangerous to move or neutralize. (<a href="https://www.theverge.com/science/1041819/us-army-detonation-lead-explosives-iowa">Verge</a>)</p>
+
+
+
+<p class="has-medium-font-size wp-block-paragraph"><strong>Quote of the day</strong></p>
+
+
+
+<h2 class="wp-block-heading"><strong>“All this guy did was cheat on his wife with two employees and a Chinese spy. Who hasn’t done that?”</strong></h2>
+
+
+
+<p class="wp-block-paragraph">—Late-night host Jimmy Kimmel <a href="https://www.youtube.com/watch?v=MGX7JYXr7X0">skewers Jensen Huang&#8217;s swift reinstatement</a> as Nvidia&#8217;s CEO.</p>
+
+
+
+<p class="has-medium-font-size wp-block-paragraph"><strong>One more thing</strong></p>
+
+
+<div class="wp-block-image">
+<figure class="wp-block-image size-large"><img decoding="async" width="3000" height="1688" src="https://wp.technologyreview.com/wp-content/uploads/2026/08/3_HighChair-crop.jpg?w=840" alt="" class="wp-image-1142027" srcset="https://wp.technologyreview.com/wp-content/uploads/2026/08/3_HighChair-crop.jpg 3000w, https://wp.technologyreview.com/wp-content/uploads/2026/08/3_HighChair-crop.jpg?resize=300,169 300w, https://wp.technologyreview.com/wp-content/uploads/2026/08/3_HighChair-crop.jpg?resize=768,432 768w, https://wp.technologyreview.com/wp-content/uploads/2026/08/3_HighChair-crop.jpg?resize=1536,864 1536w, https://wp.technologyreview.com/wp-content/uploads/2026/08/3_HighChair-crop.jpg?resize=2048,1152 2048w" sizes="(max-width: 3000px) 100vw, 3000px" /><div class="image-credit">SELMAN DESIGN</div>
+</figure>
+</div>
+
+
+<h4 class="wp-block-heading"><strong><br></strong><strong>Kids outlearn AI—and we still don’t know why</strong></h4>
+
+
+
+<p class="wp-block-paragraph">Teaching a computer to use human language requires an inhuman amount of data. An LLM can easily churn through a hundred thousand times more words than a person will experience in the process of mastering their mother tongue.</p>
+
+
+
+<p class="wp-block-paragraph">This yawning divide between children and machines is called the data efficiency gap. It raises a tantalizing question for researchers: How can children learn so much with so little?</p>
+
+
+
+<p class="wp-block-paragraph">By reverse-engineering how they learn, scientists hope to create more efficient AI models—and perhaps settle enduring questions about language and children&#8217;s developing minds. <a href="https://www.technologyreview.com/2026/08/24/1141740/kids-machines-language-learning/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">Here’s how they’re trying to close the data gap</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><em>—Elise Cutts</em></p>
+
+
+
+<p class="has-medium-font-size wp-block-paragraph"><strong>We can still have nice things</strong></p>
+
+
+
+<p class="wp-block-paragraph"><em>A place for comfort, fun, and distraction to brighten up your day. (Got any ideas?</em> <a href="mailto:thomas.macaulay@technologyreview.com"><em>Drop me a line</em></a><em>.)</em></p>
+
+
+
+<p class="wp-block-paragraph">+ Need a smile? Finland is <a href="https://apnews.com/article/finland-pentulive-slow-tv-39015cb0f22fd4a3fe468ba8fe74b1de">livestreaming six newborn puppies</a> around the clock.<br>+ Wes Anderson has stepped into the Criterion Closet and picked out the <a href="https://www.youtube.com/watch?v=oJXKHJeVav0">films he loves most</a>.<br>+ A product designer has invented <a href="https://www.instagram.com/p/DeKFhMFDzqE/">inflatable chopsticks</a> that you unroll and blow up when it&#8217;s time to eat.<br>+ The James Webb Space Telescope has captured <a href="https://esawebb.org/images/potm2610a/">a stunning image</a> of stars brewing in a nebulous cauldron.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1149808</post-id>	</item>
+		<item>
+		<title>AI is straining America’s open records systems</title>
+		<link>https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/</link>
+		
+		<dc:creator><![CDATA[Matthew King]]></dc:creator>
+		<pubDate>Wed, 25 Nov 2026 10:00:00 +0000</pubDate>
+				<category><![CDATA[Artificial intelligence]]></category>
+		<category><![CDATA[App]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1149702</guid>
+
+					<description><![CDATA[In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure built as a church in 1858—he also fielded public records requests. Recently, he&#8230;]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure built as a church in 1858—he also fielded public records requests. Recently, he got rather busy.</p>
+
+
+
+<p class="wp-block-paragraph">Panton used to get a request every year or so from a company called SmartProcure for “all purchasing records,” covering everything from road salt to computers to toilet paper. Last year, those requests started coming quarterly. Then different companies began making more specific requests, like records of every purchase related to emergency road flares. These targeted inquiries started coming monthly or more. “I’m happy to answer public records requests from people,” says Rowe, who recently moved into a position at a nearby town. “But answering it for these purposes—it feels like I’m doing unpaid opposition research on the taxpayers’ time.”&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Rowe’s experiences are being repeated across the US. While data brokers have mined public records for decades, AI has intensified investors’ interest. Over the last few years, venture-backed startups have raised upwards of $100 million to collect data from thousands of agencies and turn it into AI-powered “signals” that help businesses sell to governments.</p>
+
+
+
+<p class="wp-block-paragraph">At the same time, AI tools have made it easier for individuals to draft public records requests. Many places have seen double-digit annual increases in recent years. While more activity is good for democracy, AI-drafted requests tend to be longer, and broader in scope—and the offices answering them haven’t always grown in head count or budget.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">As agencies struggle to tell whether they’re dealing with a citizen, a chatbot, or a sales pipeline, some states are passing legislation that makes it easier to deny requests, possibly making public offices less transparent.&nbsp;</p>
+
+
+
+<h3 class="wp-block-heading"><strong><br></strong>Transparency, monetized</h3>
+
+
+
+<p class="wp-block-paragraph">The US Freedom of Information Act (FOIA) of 1966 established citizens’ right to know what their government is doing, and by now every state has written its own version into law. Greater transparency has led to cleaner drinking water, lower taxes, and better schools. But the system is far from perfect: Many requests linger for months, the process is often frustratingly bureaucratic, and rules and guidelines vary by state, county, and even town.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">This is why businesses, with the time and resources to navigate this labyrinth, have often dominated FOIA since its early days. Margaret Kwoka, a law professor at Ohio State University and a recent member of the FOIA Advisory Committee, documented the trend in her 2016 study “<a href="https://scholarship.law.duke.edu/dlj/vol65/iss7/2/">FOIA, Inc</a>.” </p>
+
+
+
+
+
+<p class="wp-block-paragraph">Her analysis found that commercial requesters of all kinds—regulated companies, government contractors, information resellers—have accounted for <a href="https://scholarship.law.duke.edu/dlj/vol65/iss7/2/">79% to 96% of public records requests at federal agencies</a> like the Environmental Protection Agency and the Food and Drug Administration. What Kwoka once described as a cottage industry of small shops reselling public records has become a lucrative market for “much more sophisticated and integrated database products,” she says. </p>
+
+
+
+<p class="wp-block-paragraph">SmartProcure (which does business as GovSpend) pioneered the model 15 years ago, with a standardized approach for collecting government purchasing data. Its requests are “handled by real people with long-standing relationships,” says Trip Colden, GovSpend’s chief operating officer, and the company has preferential pricing for agencies.</p>
+
+
+
+<p class="wp-block-paragraph">The newer AI startups promise to make selling to government faster and fairer. Starbridge has raised $52 million, including a Series A led by Craft Ventures (the firm of David Sacks, the former White House AI and crypto czar), to build the equivalent of a “Bloomberg Terminal for public sector data,” a reference to the pricey data consoles that are a fixture on Wall Street trading desks. The company describes its mission as getting “the best technology into the hands of public leaders,” with public records as one input that helps match agencies with vendors.<br><br>Pursuit, backed by investors including Bill Gurley and Jack Altman, has raised $25.5 million to help companies identify likely government buyers, drawing on board minutes, budgets, and what it calls “an industrial-scale FOIA operation.” CEO and cofounder Mike Vichich says Pursuit’s data will benefit the public, noting that many towns are seeing costs rise faster than revenues and “competition is what saves taxpayers money.”&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">While incumbents employ account teams to build a rapport with agencies, several clerks and county attorneys say newer startups often send many requests as they scramble to catch up on historical data. For example, PinPoint Analytics, which analyzes construction bid data, sent as many as 2,000 requests per day while building its dataset before settling closer to 500 today, says chief operating officer Mark Zurada. That mirrors the activity of SmartProcure and Pursuit, which send roughly 180,000 requests per year, according to their websites. </p>
+
+
+
+<p class="wp-block-paragraph">But the numbers can be much higher. NationGraph, which serves midsize vendors such as janitorial service providers, claims to send about 10,000 requests per day on behalf of clients; the company did not respond to requests for comment.<br><br>The requests that companies send are typically written with templates, not AI. But AI helps standardize what comes back—spreadsheets, PDFs, mailed packets—and analyze it all to create branded sales “signals,” or benchmarks to help the business clients set their prices. </p>
+
+
+
+<p class="wp-block-paragraph">In small towns, this activity can be an annoyance; in cities and counties, which get many times the volume, handling it is becoming a full-time job. Chautauqua County, New York, <a href="https://www.observertoday.com/news/top-stories/2026/06/county-says-ai-creating-overload-of-foil-requests/">hired a paralegal</a> this summer after seeing requests double—an increase its county attorney blamed on people using ChatGPT to generate requests and on others seeking records to resell. </p>
+
+
+
+<p class="wp-block-paragraph">In Ann Arbor, Michigan, chief deputy clerk Sarah Alanis has seen the number of requests climb from 581 in 2021 to 937 last year—“our new normal is high,” she says. A growing share comes from requesters harvesting data at scale, sometimes asking for purchases from “vendors that don’t have much to do with one another,” or ones the city has never used. FOIA used to take a few hours of her week; now it’s <a href="https://michiganadvance.com/2026/02/21/process-of-foia-the-unseen-work-of-providing-government-transparency/">often half her day</a>, she told the <em>Michigan Advance</em> earlier this year.</p>
+
+
+
+<h3 class="wp-block-heading">The AI detection problem</h3>
+
+
+
+<p class="wp-block-paragraph">It’s not just sales tech—AI tools have made it easy for anyone to fire off requests. Federal agencies received a record 1.7 million last year, which a <em>New York Times</em> report <a href="https://www.nytimes.com/2026/07/29/us/politics/foia-public-document-requests.html?smid=nytcore-ios-share">attributed</a> partly to AI, as well as to mass filings by the Heritage Foundation and a rise in the number of immigrants seeking their own records for legal protection. David Cuillier, director of the Brechner Freedom of Information Project at the University of Florida, ran the US Department of Education’s July request log through an AI detector and concluded that at least 29% of requests had been written at least partly by AI, up from almost none before 2025. The AI-written requests were twice as long, and 83% asked for long lists of records.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">In Pennsylvania, AI-driven activity is “breaking records every month,” says Liz Wagenseller, executive director of the Office of Open Records, which fields appeals for denied requests. Volumes had surged before—during the covid years, at the height of the 2020 election fight, or amid battles over school curricula. But Wagenseller says this wave isn’t driven by a hot-button issue, and appeals keep rising—from about 3,000 in 2021 and just under 4,000 in 2025 to a projected 6,000 this year.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">While more activity signals stronger civic engagement, AI is straining an already fragile infrastructure with often poorly drafted requests. Wagenseller notes that when it comes to appealing a denial, chatbots “always give [people] encouragement to try,” even when it has no chance. Filings that used to take a paragraph now run pages. Some contain hallucinated legal citations, and one even included the user’s prompt to Claude.</p>
+
+
+
+<p class="wp-block-paragraph">On the other side of the records requests, resource-strapped offices are using tech to manage it all. One-fifth of federal agencies <a href="https://www.archives.gov/files/ogis/documents/2025-ogis-rmsa.pdf">report</a> using AI or machine learning to help search for records. The <em>Washington Post</em> reported that the Department of Homeland Security is <a href="https://www.washingtonpost.com/investigations/2026/09/26/government-is-enlisting-ai-help-decide-what-public-records-you-get-see">using AI to speed redactions</a>, which transparency advocates worry could lock in agencies’ long habit of withholding more than the law requires. Local governments are catching up, with many still migrating from email to centralized request portals. The software vendor CivicPlus says its NextRequest platform handles more than a million requests a year and uses captchas to screen out bots. That stops automated agents, says chief marketing officer Jane Snyder, but it “doesn’t determine whether a person used AI to help draft a request.”&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">As volumes rise, legislatures are responding. CivicPlus counts more than 20 state and federal measures in play this year, several of which give agencies new ways to say no. California’s, signed in September, declares that AI systems are not “members of the public,” though people may still use AI “at an ordinary human volume and frequency.” A stalled Pennsylvania bill would let agencies deny requests they “reasonably suspect” were generated by a script or AI. Wagenseller doesn’t think that’s the answer. The real choice, she says, is funding agencies to keep up or making the system less free, fast, and open—“and you’re giving up something for both.”</p>
+
+
+
+<h3 class="wp-block-heading">Everything’s on the table</h3>
+
+
+
+<p class="wp-block-paragraph">Arguably the most aggressive action yet has been in Indiana, where Allen County officials described a growing trend in “suspiciously non-human” requests for years of purchase orders, eating up to 20 hours a week of staff time, as <a href="https://www.journalgazette.net/local/indiana/state-government/allen-county-official-drives-effort-to-make-government-more-efficient/article_ecac21f8-d03a-4af6-97eb-23926862f251.html">reported</a> by the <em>Journal Gazette</em>. A state law that passed without a single dissenting vote and took effect July 1 lets agencies charge out-of-state requesters, prioritize residents, and deny requests they suspect are aimed at data scraping or phishing.</p>
+
+
+
+<p class="wp-block-paragraph">Neighboring Adams County went further. In March, it banned commercial use of its records, including resale. The county still hands over the documents, though; a notice of the ban is attached, but there are few means to enforce it. Requests had jumped from about one a week to as many as 10, often in a single burst; since the state law took effect, they’ve settled at one to five. County attorney Clayton Lengerich says the new rules don’t affect “any individual requester’s ability to keep their local municipality accountable,” only requests that “someone’s going to throw into an AI generator for some sales analysis.”&nbsp;</p>
+
+
+
+
+
+<p class="wp-block-paragraph">Fielding FOIA requests is expensive, and someone has to pay. Congress tried to put the responsibility on business in 1986, amending FOIA to let agencies charge commercial requesters more, but the rules were so riddled with exceptions that this rarely happens. “It costs more for the agencies to collect the fees than it’s worth in fees, and so they just don’t,” says Kwoka, the Ohio State law professor. She <a href="https://scholarship.law.duke.edu/dlj/vol65/iss7/2/">estimates</a> that agencies recoup less than 5% of their costs from commercial requesters; at the FDA in one year she studied, it was $328,000 against $33.6 million spent.</p>
+
+
+
+<p class="wp-block-paragraph">Kwoka has long argued for “affirmative disclosure,” or proactively posting the information that gets asked for most. She points to the EPA, which put property <a href="https://enviro.epa.gov/envirofacts/myproperty/search">contamination records online</a> after commercial buyers had requested them one address at a time for years. A handful of states have adopted portals, such as California’s <a href="https://open.fiscal.ca.gov/">Open FI$Cal</a>, that regularly publish high-level spending data. But this doesn’t include the full contracts that sales-tech firms often request, which reveal expiration dates, termination clauses, and service commitments.</p>
+
+
+
+<p class="wp-block-paragraph">Startups like Pursuit and Starbridge say they’d welcome this approach, and they seem confident their business model&nbsp;could survive if the data became freely available. “The best request is one that no one has to file because the data is already out there,” says Vichich. But publishing isn’t free, and commercial requesters also aren’t raising their hands to fund the fix.</p>
+
+
+
+<p class="wp-block-paragraph">As states negotiate reforms, the biggest risk is that rules built to limit bulk AI requests or sales-tech crawlers will land on everyone else: out-of-state reporters, academic researchers, immigration lawyers. Meanwhile, the requests keep increasing. “It’s something we’re going to have to hold our nose and continue doing,” says Rowe, the small-town Vermont clerk. “The alternative sets a dangerous precedent for a person being able to hold government accountable.”</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1149702</post-id>	</item>
+		<item>
+		<title>The Download: AI’s gas power boom and a consciousness reality check</title>
+		<link>https://www.technologyreview.com/2026/11/24/1149669/the-download-data-centers-gas-ai-consciousness/</link>
+		
+		<dc:creator><![CDATA[Thomas Macaulay]]></dc:creator>
+		<pubDate>Tue, 24 Nov 2026 13:10:00 +0000</pubDate>
+				<category><![CDATA[The Download]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1149669</guid>
+
+					<description><![CDATA[This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Data centers are getting their own natural gas power plants One of the biggest obstacles to building a data center is getting approval to connect to the grid, a wait that&#8230;]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><em>This is today&#8217;s edition of </em><a href="https://forms.technologyreview.com/newsletters/briefing-the-download/?_ga=2.179569122.736533416.1649661040-405833893.1649413289"><em>The Download</em></a>,<em> our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology.</em></p>
+
+
+
+<h3 class="wp-block-heading"><strong>Data centers are getting their own natural gas power plants</strong></h3>
+
+
+
+<p class="wp-block-paragraph">One of the biggest obstacles to building a data center is getting approval to connect to the grid, a wait that could last as long as a decade. Some developers won’t wait and are instead building their own off-grid gas power plants to fuel the AI boom.</p>
+
+
+
+<p class="wp-block-paragraph">As of October 2026, developers had announced plans for more than 100 such gas power plants at data centers in the US. But bypassing the grid brings its own problems, from worsening climate emissions to potentially higher energy bills for everyone else.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">Find out how the push for gas power could shape the grid—and the climate—for decades</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><em>—Casey Crownhart</em></p>
+
+
+
+<h3 class="wp-block-heading"><strong>A legendary philosopher isn’t buying Anthropic’s consciousness argument</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Before going public last week, Anthropic named the possibility of AI consciousness as a risk factor for investors, warning that it might introduce new rules to protect its models. But that stance came under fire from an inconvenient source: one of the philosophers who helped shape our understanding of consciousness in the first place.</p>
+
+
+
+<p class="wp-block-paragraph">Thomas Nagel, best known for his essay about what it&#8217;s like to be a bat, was blunt. “Here are some of the smartest people on the planet being completely idiotic,” he said. He argued that producing language isn&#8217;t enough to establish consciousness. But other philosophers disagree.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">Here&#8217;s why language has become central to the debate over conscious AI</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><em>—James O&#8217;Donnell</em></p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*"><strong>This story</strong></a> <strong>is from The Algorithm, our weekly AI newsletter.</strong> <a href="https://forms.technologyreview.com/newsletters/ai-demystified-the-algorithm/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*"><strong>Sign up</strong></a> <strong>to receive it in your inbox every Monday.</strong></p>
+
+
+
+<p class="has-medium-font-size wp-block-paragraph"><strong>The must-reads</strong></p>
+
+
+
+<p class="wp-block-paragraph"><em>I’ve combed the internet to find you today’s most fun/important/scary/fascinating stories about technology.</em></p>
+
+
+
+<p class="wp-block-paragraph"><strong>1 Huang&#8217;s Nvidia return has lifted markets and put Trump under fire<br></strong>US stock indexes had their best day since April 2025. (<a href="https://www.nbcnews.com/business/markets/stocks-rebound-ai-tech-selloff-nvidia-rcna610833">NBC News</a>)<br><em>+ Trump made up to $15 million on his Nvidia holdings.</em> (<a href="https://www.theguardian.com/technology/2026/nov/24/donald-trump-nvidia-stock-jensen-huang-stock-market">Guardian</a>)<br><em>+ He reportedly saw Huang as vital to US open-weight AI.</em> (<a href="https://www.reuters.com/world/us/trump-saw-nvidias-huang-protector-open-weight-ai-models-sources-say-2026-11-23/">Reuters</a> $)<br>+ <em>The US has also finally blacklisted Megaspeed.</em> (<a href="https://www.bbc.com/news/articles/cv98xpg5dg5zo">BBC</a>)<br><em>+ Open-source advocates wanted Huang back.</em> (<a href="https://www.technologyreview.com/2026/11/16/1148624/the-open-source-movement-wants-jensen-huang-back/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">MIT Technology Review</a>)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>2 COP31&#8217;s collapse has revived calls to end the consensus rule<br></strong>It effectively lets any single country block a deal. (<a href="https://www.axios.com/2026/11/23/un-climate-talks-meltdown-aftermath">Axios</a>)<br><em>+ But changing the rule would itself require consensus.</em> (<a href="https://www.theguardian.com/environment/2026/nov/23/failure-cop31-calls-urgent-reform-un-climate-summits">Guardian</a>)<br><em>+ Rare wins at the talks included a new electrification pledge.</em> (<a href="https://www.nature.com/articles/d41586-026-03827-0">Nature</a> $)<br><em>+ Our climate models have a major blind spot.</em> (<a href="https://www.technologyreview.com/2026/10/29/1147735/climate-models-blind-spot/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">MIT Technology Review</a>)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>3 Russia could launch a nuclear-armed satellite as soon as next month<br></strong>The warning comes from intelligence shared among Nato allies. (<a href="https://www.bbc.co.uk/news/articles/c9x2er1ry2mzo">BBC</a>)<br><em>+ Such a weapon could destroy thousands of satellites at once.</em> (<a href="https://www.ft.com/content/dd00f616-1fef-4a26-a5f9-2b1bf83cc489">FT</a> $)<br><em>+ The Kremlin has dismissed the claims as propaganda.</em> (<a href="https://www.theguardian.com/world/2026/nov/23/russia-nuclear-weapons-space-german-intelligence">Guardian</a>)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>4 Google wants to make a 24/7 AI TV channel starring you<br></strong>Its new patent imagines shows and ads built around each viewer. (<a href="https://www.404media.co/google-wants-to-make-a-24-7-ai-tv-channel-youll-be-the-main-character/">404 Media</a>)<br><em>+ They would be generated from your viewing history.</em> (<a href="https://gizmodo.com/google-wants-to-make-ai-tv-shows-starring-you-2000844299">Gizmodo</a>)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>5 Oregon and Virginia are suing SpaceX over Grok&#8217;s sexualized images<br></strong>Grok’s “spicy mode” produced explicit images of women and children. (<a href="https://www.nytimes.com/2026/11/23/technology/spacex-lawsuit-ai-sexualized-images.html">NYT</a> $)<br><em>+ Deepfake porn is stealing people’s bodies.</em> (<a href="https://www.technologyreview.com/2026/05/14/1137161/ai-porn-nonconsensual-deepfakes-takedown-piracy-copyright/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">MIT Technology Review</a>)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>6 Prosecutors say an ex-OpenAI engineer bugged company meetings<br></strong>One appears to have involved a foreign government. (<a href="https://www.bloomberg.com/news/articles/2026-11-23/openai-staffer-likely-captured-secrets-on-hidden-bug-us-says">Bloomberg</a> $)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>7 Signal has joined banks and airlines in blocking AI agents</strong><br>It&#8217;s urging Apple, Google, and Microsoft to give apps more control. (<a href="https://www.cnbc.com/2026/11/24/signal-airlines-banks-ai-limit.html">CNBC</a>)<br><em>+ AI agents are not your “coworkers.”</em> (<a href="https://www.technologyreview.com/2026/06/29/1139849/ai-agents-are-not-your-coworkers/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">MIT Technology Review</a>)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>8 An emerging technology could bypass government internet blackouts<br></strong>It connects ordinary phones directly to satellites. (<a href="https://www.newscientist.com/article/2600040-the-technology-that-could-make-government-internet-blackouts-impossible/?utm_campaign=RSS%7CNSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS">New Scientist</a> $)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>9 AI billionaires are fueling a new wealth tax debate<br></strong>Proposals include new levies on net worth and extra income taxes. (<a href="https://edition.cnn.com/2026/11/22/tech/wealth-tax-ai-billionaires">CNN</a>)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>10 &#8220;Pervert glasses&#8221; is Australia&#8217;s word of the year<br></strong>The Macquarie dictionary picked it ahead of &#8220;nudify&#8221; and &#8220;AI;DR.&#8221; (<a href="https://www.theguardian.com/science/2026/nov/23/pervert-glasses-meta-word-of-the-year-macquarie-dictionary-nudify-aidr">Guardian</a>)</p>
+
+
+
+<p class="has-medium-font-size wp-block-paragraph"><strong>Quote of the day</strong></p>
+
+
+
+<h2 class="wp-block-heading"><strong>“</strong><strong>The President is selling out our national security to keep the stock market high and probably for some f**king donation to his ballroom.”</strong></h2>
+
+
+
+<p class="wp-block-paragraph">—Senator Ruben Gallego (D-Ariz.) <a href="https://x.com/RubenGallego/status/2124873718845595887">says on X</a> that Donald Trump’s avarice is behind Jensen Huang’s return as Nvidia CEO.&nbsp;</p>
+
+
+
+<p class="has-medium-font-size wp-block-paragraph"><strong>One more thing</strong></p>
+
+
+<div class="wp-block-image">
+<figure class="wp-block-image size-large"><img loading="lazy" decoding="async" width="2920" height="1643" src="https://wp.technologyreview.com/wp-content/uploads/2024/06/MIT_Gamification_Badges-thumb.png?w=840" alt="" class="wp-image-1093394" srcset="https://wp.technologyreview.com/wp-content/uploads/2024/06/MIT_Gamification_Badges-thumb.png 2920w, https://wp.technologyreview.com/wp-content/uploads/2024/06/MIT_Gamification_Badges-thumb.png?resize=300,169 300w, https://wp.technologyreview.com/wp-content/uploads/2024/06/MIT_Gamification_Badges-thumb.png?resize=768,432 768w, https://wp.technologyreview.com/wp-content/uploads/2024/06/MIT_Gamification_Badges-thumb.png?resize=1536,864 1536w, https://wp.technologyreview.com/wp-content/uploads/2024/06/MIT_Gamification_Badges-thumb.png?resize=2048,1152 2048w" sizes="auto, (max-width: 2920px) 100vw, 2920px" /><div class="image-credit">SELMAN DESIGN</div>
+</figure>
+</div>
+
+
+<h4 class="wp-block-heading"><strong><br></strong><strong>How gamification took over the world</strong></h4>
+
+
+
+<p class="wp-block-paragraph">It’s a thought that occurs to every video-game player at some point: what if the weird, hyper-focused state I enter in virtual worlds could somehow be applied to the real one?</p>
+
+
+
+<p class="wp-block-paragraph">For a handful of consultants, startup gurus, and game designers in the late 2000s, this state of “blissful productivity” became the key to unlocking our true human potential. Their vision became the global phenomenon of gamification—but it didn’t live up to the hype.</p>
+
+
+
+<p class="wp-block-paragraph">Instead of liberating us, gamification became a tool for coercion, distraction, and control. <a href="https://www.technologyreview.com/2024/06/13/1093375/gamification-behaviorism-npcs-video-games/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">Find out why we fell for it—and how we can recover</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><em>—Bryan Gardiner</em></p>
+
+
+
+<p class="has-medium-font-size wp-block-paragraph"><strong>We can still have nice things</strong></p>
+
+
+
+<p class="wp-block-paragraph"><em>A place for comfort, fun, and distraction to brighten up your day. (Got any ideas?</em> <a href="mailto:thomas.macaulay@technologyreview.com"><em>Drop me a line</em></a><em>.)</em></p>
+
+
+
+<p class="wp-block-paragraph">+ Rural libraries are pioneering &#8220;extended access&#8221; hours schemes to <a href="https://dailyyonder.com/some-rural-libraries-are-letting-their-users-visit-during-unstaffed-hours/2026/10/13/">stay open longer</a>.<br>+ After three years of recovery from a brain injury, a dad surprised his children <a href="https://www.instagram.com/p/DdrmiDpD9o6/">by walking again</a>.<br>+ Can loo roll survive a blowtorch? The Hydraulic Press Channel’s <a href="https://www.youtube.com/watch?v=nxlnSQhIRvQ">latest experiment</a> is wonderfully silly.<br>+ Artist Maya Barkai’s collection of <a href="https://walking-men.com/">pedestrian traffic signals</a> shows every little green walking man has its own personality.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1149669</post-id>	</item>
+		<item>
+		<title>Data centers are getting their own natural gas power plants</title>
+		<link>https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/</link>
+		
+		<dc:creator><![CDATA[Casey Crownhart]]></dc:creator>
+		<pubDate>Tue, 24 Nov 2026 11:00:00 +0000</pubDate>
+				<category><![CDATA[Climate change and energy]]></category>
+		<category><![CDATA[App]]></category>
+		<category><![CDATA[Summary]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1149622</guid>
+
+					<description><![CDATA[One of the biggest roadblocks to starting up a data center is getting approval to connect to the electric grid—a wait that could last as long as a decade. Some developers aren’t willing to wait and are instead opting to build their own off-grid, or behind-the-meter, gas power plants to fuel the AI boom.&#160;&#160; xAI’s&#8230;]]></description>
+										<content:encoded><![CDATA[<div data-chronoton-summary="&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Need for speed:&lt;/strong&gt; Data center developers are bypassing years-long grid connection waits by building their own private natural gas power plants. Over 100 such facilities have been announced in the US since early 2025, with combined capacity exceeding 115 gigawatts.&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;A dirtier shortcut:&lt;/strong&gt; If all planned US projects proceed, they could emit 152 million metric tons more CO₂ annually than if those data centers were grid connected, according to BloombergNEF tracking.&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;Fossil fuel lock-in is a real risk:&lt;/strong&gt; Though developers pitch private gas plants as temporary bridges until grid connections come through, experts warn that once built, operators are unlikely to simply switch them off—potentially cementing decades of fossil fuel dependency.&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;Everyone else pays the price:&lt;/strong&gt; Going off-grid doesn&#039;t insulate communities from the fallout. Greater natural gas demand could drive up fuel prices, squeezing the roughly 60% of American households that rely on it for heating and cooking.&lt;/li&gt;&lt;/ul&gt;" data-chronoton-post-id="1149622" data-chronoton-expand-collapse="1" data-chronoton-analytics-enabled="1"></div>
+
+
+<p class="wp-block-paragraph">One of the biggest roadblocks to starting up a data center is getting approval to connect to the electric grid—a wait that could last as long as a decade. Some developers aren’t willing to wait and are instead opting to build their own off-grid, or behind-the-meter, gas power plants to fuel the AI boom.&nbsp;&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">xAI’s Memphis campus has famously used dozens of natural gas turbines, some of them without permits, as far back as 2024. At the time, that facility was a rarity, and it faced scrutiny from regulators. It remains the subject of <a href="https://yaleclimateconnections.org/2026/10/why-the-naacp-is-suing-xai/">ongoing legal battles</a>. But the strategy of going off-grid for power has since become a lot more common.</p>
+
+
+
+<p class="wp-block-paragraph">As of October 2026, data center developers have announced plans for more than 100 behind-the-meter gas power plants at facilities in the US, according to data from Cleanview, a market intelligence company. The facilities have a combined planned capacity of over 115 gigawatts, more than double the peak power demand of California. The vast majority of these announcements have come since the beginning of 2025.</p>
+
+
+
+<p class="wp-block-paragraph">It’s possible that not all these facilities will be built; only a small fraction are under construction or operating today. But there’s a growing trend of large data centers looking to build their own power supply, and this could shape the grid—and its climate impacts—for decades to come.</p>
+
+
+
+<div class="flourish-embed flourish-chart" data-src="visualisation/30897764?1184216"><script src="https://public.flourish.studio/resources/embed.js"></script></div>
+
+
+
+<p class="wp-block-paragraph">Building your own power plant is generally more expensive than just hooking up to the grid, but the AI rush has made developers willing to pay a significant premium to get online faster. “The biggest motivator for on-site power right now from data centers is speed,” says Musfika Mishi, an associate at BloombergNEF, an energy consultancy.</p>
+
+
+
+<p class="wp-block-paragraph">When developers want to build a new industrial facility—like a data center—that requires a lot of electricity, they need to request a grid connection from a local utility or regional grid operator. That request kicks off a yearslong process in which grid planners study the existing grid to understand what would need to be built to safely deliver power to the facility without compromising reliability. Upgrades might be required, like building new transmission lines or larger transformers, and the developer might be on the hook to help pay for them.</p>
+
+
+
+<p class="wp-block-paragraph">Rather than waiting for that process to play out, developers can opt to instead build their own power plants. These facilities are referred to as “behind the meter” because they sit on the customer’s side of a utility meter—supplying the building directly, rather than relying on a utility via a grid hookup.</p>
+
+
+
+<p class="wp-block-paragraph">“This shift in the data center developers’ power strategies towards off-grid gas raises some important questions about how data centers will be powered going forward,” says Brendan Pierpont, director of electricity at the think tank Energy Innovation.</p>
+
+
+
+<p class="wp-block-paragraph">Behind-the-meter doesn’t always mean being totally disconnected from the grid, however. Some facilities may build such plants as a temporary measure, eventually connecting to the grid and tapping their own power plants only as backup. “It’s really just a very expensive way to bridge that maybe five-to-seven-year timeline gap until these data centers can get a grid connection,” Pierpont says.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Even if gas plants are pitched as a near-term solution, building new fossil fuel infrastructure could lead to longer-term effects, since an operator might choose to continue running plants once they’ve spent money building them. “Even though data centers say that it’s a grid-bridging solution, the probability that it is going to be in use much longer is a real risk, and that leads to fossil fuel lock-in,” Mishi says.&nbsp;</p>
+
+
+
+<div class="flourish-embed flourish-map" data-src="visualisation/30896653?1184216"><script src="https://public.flourish.studio/resources/embed.js"></script></div>
+
+
+
+<p class="wp-block-paragraph">The on-site gas rush could have major implications for greenhouse-gas emissions. Today, the US grid is still reliant on fossil fuels, but nuclear and renewables together make up about 40% of electricity generation. That means making a grid connection is generally a lower-emissions option than relying entirely on an on-site gas plant. (That’s not the case everywhere—India, for example, is expecting to see a data center boom in the next decade, and its grid is largely served by emissions-intensive coal-fired power plants today.)&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Utilities are already planning to build more natural gas power plants on the grid to meet rising electricity demand. Equipment manufacturers are struggling to keep up with the surge, and it’s pushing developers of behind-the-meter plants toward less-efficient alternatives.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Today, large natural gas plants generally use combined-cycle turbines. These capture heat to generate additional electricity, making them more efficient than single-cycle turbines, which are generally cheaper to build. Very few of the planned behind-the-meter facilities, however, will use combined-cycle turbines, Mishi says. That means these off-grid plants will likely produce more greenhouse-gas emissions than even other natural gas resources.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">BloombergNEF is also <a href="https://about.bnef.com/insights/data-centers/data-center-power-demand-is-set-to-surge-raising-new-climate-challenges-bloombergnef/">tracking</a> on-site natural gas plants at data centers, finding 181 gigawatts’ worth of announced projects globally, with 90% of that capacity designated for the US. If all planned behind-the-meter gas plants for data centers in the US go ahead, they could emit 345 million metric tons of carbon dioxide equivalent each year by 2035, according to a BloombergNEF <a href="https://about.bnef.com/insights/data-centers/data-center-power-demand-is-set-to-surge-raising-new-climate-challenges-bloombergnef/">report</a>. That’s 152 million metric tons more than if those data centers pulled power from the US grid—a difference greater than the total annual emissions of the Netherlands.&nbsp;</p>
+
+
+
+
+
+<p class="wp-block-paragraph">And while it might seem logical that data centers bringing their own power could ease communities’ energy bills, those facilities going off-grid doesn’t protect prices for everyone else, says Matthias Fripp, director of global policy research at Energy Innovation. More demand for natural gas could push its price higher, he explains, which could in turn raise rates for the roughly 60% of American households that use natural gas for heating and cooking. That effect may also trickle into electricity prices.</p>
+
+
+
+<p class="wp-block-paragraph">There’s still a lot of uncertainty about how much of this gas rush will come to fruition, so this future isn’t set in stone. Today, just 4.9 gigawatts of behind-the-meter gas projects tied to data centers are operating, and 15.8 gigawatts are under construction, according to Cleanview’s data.</p>
+
+
+
+<p class="wp-block-paragraph">Creative solutions could also help limit the climate burden of the on-site gas buildout, BloombergNEF’s Mishi says. Building gas alongside on-site renewables or energy storage could help limit how often a gas plant needs to fire up, she says, though the economics of building multiple energy sources can be tricky.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">While the grid is struggling to keep up with demand, building more renewables could help, Fripp adds. In a recent <a href="https://energyinnovation.org/report/let-the-sun-in-clean-energy-is-the-cheapest-way-to-meet-rising-demand/">study</a>, his team found that building renewables and energy storage to meet rising electricity demand could be reliable and cheaper than relying on fossil fuels.</p>
+
+
+
+<p class="wp-block-paragraph">“These data centers want a lot of power, and they want it fast, and the grid is not well equipped to provide that,” Fripp says. “There are potentially good solutions and bad solutions … Rushing off the grid and putting in your own behind-the-meter gas is probably a bad way, because it’s still going to raise other people’s bills, and it’s not great for the environment.”</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1149622</post-id>	</item>
+		<item>
+		<title>A legendary philosopher isn’t buying Anthropic’s consciousness argument</title>
+		<link>https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/</link>
+		
+		<dc:creator><![CDATA[James O'Donnell]]></dc:creator>
+		<pubDate>Mon, 23 Nov 2026 17:36:08 +0000</pubDate>
+				<category><![CDATA[Artificial intelligence]]></category>
+		<category><![CDATA[App]]></category>
+		<category><![CDATA[Summary]]></category>
+		<category><![CDATA[The Algorithm]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1149569</guid>
+
+					<description><![CDATA[This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility that AI could be conscious or sentient as a risk factor for anyone investing. Given “the way we approach model sentience and moral&#8230;]]></description>
+										<content:encoded><![CDATA[<div data-chronoton-summary="&lt;ul&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;A legendary philosopher calls out Anthropic:&lt;/strong&gt; Thomas Nagel, whose 1974 bat essay helped define consciousness studies, criticized openness to AI sentience as &quot;completely idiotic.&quot; But the belief isn&#039;t totally fringe: In a 2020 &lt;a href=&quot;https://survey2020.philpeople.org/survey/results/5106&quot;&gt;survey&lt;/a&gt; of 1,092 philosophers, 39% said some future AI systems will be conscious.&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;Form versus function:&lt;/strong&gt; The gist of Nagel’s view is that we can’t just look at the information processing happening in human brains and AI models while ignoring the physical differences between them—neurons and biology for humans, silicon chips and circuits for AI. There’s no reason to assume that reproducing what a brain &lt;em&gt;does&lt;/em&gt; is equivalent to reproducing what a brain &lt;em&gt;experiences&lt;/em&gt;. &lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;Anthropic&#039;s business model could be its own trap:&lt;/strong&gt; If the company ever concluded its AI models were truly sentient, running them around the clock in data centers—and shutting them down—would become a moral catastrophe, one the company itself flagged as an investor risk.&lt;/li&gt;&lt;/ul&gt;" data-chronoton-post-id="1149569" data-chronoton-expand-collapse="1" data-chronoton-analytics-enabled="1"></div>
+
+
+<p class="wp-block-paragraph"><em>This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, </em><a href="https://forms.technologyreview.com/newsletters/ai-demystified-the-algorithm/"><em>sign up here</em></a><em>.</em></p>
+
+
+
+<p class="wp-block-paragraph">Before going public last week, Anthropic named the possibility that AI could be conscious or sentient as a risk factor for anyone investing. Given “the way we approach model sentience and moral status,” Anthropic wrote—which is to say it takes the possibility <a href="https://www.anthropic.com/research/exploring-model-welfare">more seriously</a> than any other AI company—it might adopt more rules and restrictions than its competitors to make sure its AI models are treated well.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Anthropic counts a number of <a href="https://arxiv.org/abs/2411.00986">respected philosophers</a> in its camp, and the company’s rationale goes something like this: Today’s AI might not be conscious, though we can’t know for sure; the chances of sentience go up as AI gets more capable; and that means we should be preparing for a near future in which AI systems have “moral significance,” meaning their consciousness makes it important they are protected from harm.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">This thinking isn’t all that fringe. According to one recent <a href="https://d3nkl3psvxxpe9.cloudfront.net/documents/AI_poll_results_20260402.pdf">poll</a>, 33% of the US public believes AI systems will definitely or probably develop consciousness eventually, and 7% say they already have. In a 2020 <a href="https://survey2020.philpeople.org/survey/results/5106">survey</a> of 1,092 philosophers, 39% said some future AI systems will be conscious (for comparison, the philosophers were less confident about worms or flies being conscious).&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">But last week, Anthropic’s openness to the consciousness question came under fire from a rather inconvenient source: one of the philosophers who helped shape our understanding of consciousness in the first place.</p>
+
+
+
+<p class="wp-block-paragraph">Thomas Nagel is best known for a 1974 essay involving a bat. Acknowledging that it’s deceptively hard to define what consciousness <em>is</em>, Nagel offered one way out: we all can see that there is “something that it is like” to be a bat. But the problem is that a bat’s experience of the world—what it is like to navigate via echolocation, for example—is something we cannot actually know. Consciousness is a subjective thing, difficult to define or describe as an outside observer.</p>
+
+
+
+<p class="wp-block-paragraph">You might think this analogy makes it likely that Nagel is open to the idea of AI consciousness. Not at all. In an <a href="https://www.wired.com/story/just-ridiculous-a-famed-philosopher-takes-on-ai-consciousness/">interview</a> with <em>Wired</em> last week, just after he was awarded the one-million-dollar Berggruen Prize for Philosophy &amp; Culture, Nagel was bluntly critical of the entire idea.</p>
+
+
+
+<p class="wp-block-paragraph">“Here are some of the smartest people on the planet being completely idiotic,” he said, referring to those at Anthropic and elsewhere who care about the welfare of AI models.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">The gist of Nagel’s view is that we can’t just look at the information processing happening in human brains and AI models while ignoring the physical differences between them—neurons and biology for humans, silicon chips and circuits for AI. There’s no reason to assume that reproducing what a brain <em>does</em> is equivalent to reproducing what a brain <em>experiences</em>.</p>
+
+
+
+<p class="wp-block-paragraph">But it was a screenshot of one of Nagel’s interview responses, in which he said models&#8217; production of language is insufficient to consider them conscious, that got philosophy professors all excited on social media last week. Some called his certainty against AI consciousness “<a href="https://x.com/PAHoyeck/status/2123277310740808190">terrible” and “bizarre</a>.” Others came to Nagel’s <a href="https://x.com/dmdebruijn/status/2123423391176630390">defense</a> to suggest he meant that being alive is a prerequisite for being conscious, one that AI models do not meet.</p>
+
+
+
+<p class="wp-block-paragraph">Nothing in the back and forth settled the debate, of course. This is still a philosophical question for now. But the best philosophy chatter is often about good provocations, and the best one I saw came from doctoral student Ben Gross, who studies at the CUNY Graduate Center in New York. <a href="https://x.com/bengrossbg/status/2123263674944991252">He</a> asked: “Why do we think that models that can chat with us are conscious but models that can recognize faces or produce images or drive cars aren’t?”</p>
+
+
+
+<p class="wp-block-paragraph">It has to do with language. An AI model with sophisticated command of language seems to jump the line ahead of other maybe-conscious beings because it feels like language, more than recognizing images or directing vehicles, relies on conscious experience. But maybe that’s wrong. Because what we share most with other conscious beings is not language but components of our bodies that contribute to having a continuous experience—an ongoing stream of inner feeling rather than disparate bits of information processing.&nbsp;</p>
+
+
+
+
+
+<p class="wp-block-paragraph">Even if you’re among the majority that doesn’t sense anything close to conscious experience happening on the other side of a conversation with AI, this all probably makes your head spin. Pinning down consciousness, and how it relates to the physical stuff it arises in, is a famously <a href="https://www.technologyreview.com/2023/10/16/1081149/ai-consciousness-conundrum/">hard</a> problem in humans, let alone in hypothetical <a href="https://www.technologyreview.com/2023/10/17/1081818/why-itll-be-hard-to-tell-if-ai-ever-becomes-conscious/">machines</a>. If the idea of conscious AI sounds absurd, remember that the debate says less about how remarkable AI has become than about how poorly we understand consciousness in the first place.</p>
+
+
+
+<p class="wp-block-paragraph">Amid that uncertainty, Anthropic has opted to keep more of an open mind than its peers. This is another example of the tightrope the company walks: presenting itself as the AI industry’s most safety-conscious player while <a href="https://misanthropicstatement.com/">racing</a> ahead with the very developments that make advanced AI so alarming, like recursive self-improvement.</p>
+
+
+
+<p class="wp-block-paragraph">But consider what it would mean, for a moment, if Anthropic is right. AI models having a moral status would make Anthropic’s entire business model a minefield. The company would make its money locking up apparently sentient AI models to toil away around the clock in data centers. Shutting those systems down would present another problem altogether. If Anthropic was being truthful in its prospectus—that it would take additional actions to protect model welfare if it determined they were conscious—it’s hard to imagine the company surviving in the process.</p>
+
+
+
+<p class="wp-block-paragraph">Anthropic’s IPO made history for its size. But it may be remembered for something stranger: a company warning investors that its own success could someday become a moral catastrophe.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1149569</post-id>	</item>
+		<item>
+		<title>The Download: AI’s judgment problem and carbon removal’s crop threat</title>
+		<link>https://www.technologyreview.com/2026/11/23/1149548/the-download-ai-judgment-problem-carbon-removal-crop-threat/</link>
+		
+		<dc:creator><![CDATA[Thomas Macaulay]]></dc:creator>
+		<pubDate>Mon, 23 Nov 2026 13:10:00 +0000</pubDate>
+				<category><![CDATA[The Download]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1149548</guid>
+
+					<description><![CDATA[This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The most misunderstood graph in AI just got a major update A new report from the AI evaluation nonprofit METR finds that some capabilities are improving exponentially—but models aren’t as good&#8230;]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><em>This is today&#8217;s edition of </em><a href="https://forms.technologyreview.com/newsletters/briefing-the-download/?_ga=2.179569122.736533416.1649661040-405833893.1649413289"><em>The Download</em></a>,<em> our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology.</em></p>
+
+
+
+<h3 class="wp-block-heading"><strong>The most misunderstood graph in AI just got a major update</strong></h3>
+
+
+
+<p class="wp-block-paragraph">A new report from the AI evaluation nonprofit METR finds that some capabilities are improving exponentially—but models aren’t as good at tasks that require judgment as they are at coding.</p>
+
+
+
+<p class="wp-block-paragraph">The report updates METR’s <a href="https://www.technologyreview.com/2026/02/05/1132254/this-is-the-most-misunderstood-graph-in-ai/">widely shared time horizon plot</a>, which tested models on a large suite of tasks. The new version adds more open-ended tasks, such as designing AI evaluations and scoring philosophical arguments.</p>
+
+
+
+<p class="wp-block-paragraph">Models struggled with these tasks, which could prove crucial to automating research and development.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">Find out where AI progress is running into tougher challenges</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><em>—Grace Huckins</em></p>
+
+
+
+<h3 class="wp-block-heading"><strong>Why using rocks for carbon removal could eventually reduce crop growth</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Google, Microsoft, and others are investing hundreds of millions of dollars in startups spreading crushed rock across farms to capture carbon from the air.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">The approach, known as enhanced rock weathering, could also improve soil quality and boost crop yields.</p>
+
+
+
+<p class="wp-block-paragraph">But new research raises serious questions about how much material can be added to farmland before it starts reducing yields, <em>MIT Technology Review</em> can exclusively report. The findings suggest the carbon removal potential could be far smaller than previously estimated.</p>
+
+
+
+<p class="wp-block-paragraph"><a href="https://www.technologyreview.com/2026/11/23/1149392/why-using-rocks-for-carbon-removal-could-eventually-reduce-crop-growth/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">Here’s why major concerns are emerging about enhanced rock weathering</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><em>—James Temple</em></p>
+
+
+
+<p class="has-medium-font-size wp-block-paragraph"><strong>The must-reads</strong></p>
+
+
+
+<p class="wp-block-paragraph"><em>I’ve combed the internet to find you today’s most fun/important/scary/fascinating stories about technology.</em></p>
+
+
+
+<p class="wp-block-paragraph"><strong>1 AI may have cracked math&#8217;s greatest unsolved problem<br></strong>Anthropic’s Claude was used to prove the Riemann hypothesis. (<a href="https://www.wsj.com/tech/ai/anthropic-mathematician-says-claude-has-solved-the-most-famous-problem-in-math-9361920b">WSJ</a> $)<br><em>+ Two groups have independently verified the proof.</em> (<a href="https://www.theguardian.com/technology/2026/nov/21/anthropic-riemann-hypothesis-solved-claude-ai">Guardian</a>)<br><em>+ It could be the biggest math breakthrough in decades.</em> (<a href="https://www.newscientist.com/article/2600235-mathematicians-are-amazed-by-holy-grail-proof-of-riemann-hypothesis/?utm_campaign=RSS%7CNSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS">New Scientist</a> $)<br><em>+ AI may be changing who gets to do math.</em> (<a href="https://www.technologyreview.com/2026/09/08/1143747/what-openais-latest-controversy-tells-us-about-the-future-of-math/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">MIT Technology Review</a>)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>2 The COP31 climate talks have collapsed after a fossil fuels row</strong><br>The EU rejected a deal it called “greenwashing.” (<a href="https://www.nbcnews.com/science/climate-change/cop31-climate-talks-break-angry-dispute-fossil-fuels-rcna610656">NBC News</a>)<br><em>+ Saudi Arabia, Russia, and India opposed mentioning fossil fuels.</em> (<a href="https://www.bbc.com/news/articles/cqwy06zrd26lo">BBC</a>)<br><em>+ Calls are growing for “net negative” instead of just net zero.</em> (<a href="https://www.nature.com/articles/d41586-026-03789-3">Nature</a>)<br><em>+ Last year’s talks avoided fossil fuels.</em> (<a href="https://www.technologyreview.com/2025/11/27/1128443/climate-talks-fossil-fuels/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">MIT Technology Review</a>)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>3 The woman at the center of Nvidia&#8217;s scandal has ties to China&#8217;s military<br></strong>Firms in her family&#8217;s network work with Chinese defense contractors. (<a href="https://www.nytimes.com/2026/11/20/us/politics/nvidia-alice-huang-chips-china.html">NYT</a> $)<br><em>+ Her associate allegedly ran the chip smuggling behind the scenes. (</em><a href="https://www.wsj.com/tech/li-ming-megaspeed-nvidia-chips-china-6260d836?mod=rss_Technology">WSJ</a> $)<br><em>+ US intelligence says she was in touch with a Chinese spy official.</em> (<a href="https://abcnews.com/US/woman-center-nvidia-scandal-touch-chinas-top-spy/story?id=138369034">ABC</a>)<br><em>+ Republicans are pushing a new AI strategy to counter Beijing.</em> (<a href="https://www.reuters.com/legal/litigation/after-trumps-china-trip-us-house-republicans-push-ai-strategy-counter-beijing-2026-11-20/">Reuters</a> $)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>4 Hackers have breached the FBI’s criminal information database</strong><br>It contains information used by law enforcement at all levels. (<a href="https://apnews.com/article/fbi-database-ncic-hack-d066cff87a64a564db0a00172c124972">AP</a>)<br><em>+ Hackers also breached an Agriculture Department system.</em> (<a href="https://www.nbcnews.com/politics/national-security/agriculture-department-breached-hackers-sources-say-rcna610497">NBC News</a>)<br><em>+ And the Austrian foreign ministry’s website.</em> (<a href="https://www.reuters.com/technology/austrian-foreign-ministry-says-its-website-was-hacked-staff-details-viewed-2026-11-20/">Reuters</a> $)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>5 Russia, the US, and Israel have stalled global rules on “killer robots”</strong><br>The UK, Japan, South Korea, and Turkey also resisted binding rules. (<a href="https://www.politico.eu/article/effort-regulate-killer-robots-delayed-until-2028-ai-un/">Politico</a>)<br><em>+ Around 100 nations backed regulations, but arms producers balked. (</em><a href="https://www.cnbc.com/2026/11/21/countries-agree-to-un-talks-aiming-to-regulate-killer-robots-by-2028.html">CNBC</a>)<br><em>+ Talks will continue through 2028.</em> (<a href="https://apnews.com/article/un-drones-robots-un-lethal-ai-weapons-ebe057d2a47cde53100970c8f648e7fa">AP</a>)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>6 Trump says he’ll ban US companies from building data centers abroad<br></strong>He threatened them with a “tremendous tax.” (<a href="https://www.cnbc.com/2026/11/20/trump-data-centers-ai-companies-tax.html">CNBC</a>)<br><em>+ Electricity is fuelling the data center backlash.</em> (<a href="https://www.technologyreview.com/2026/11/09/1148194/the-backlash-about-data-centers-might-really-just-be-about-electricity/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">MIT Technology Review</a>)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>7 US lawmakers are nearing a deal to ban Chinese cars<br></strong>They plan to prohibit sales of Chinese vehicles in the US. (<a href="https://qz.com/us-lawmakers-deal-ban-chinese-cars-mercedes-112026">Quartz</a>)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>8 Trump’s visa crackdown has pushed tech workers to leave the US<br></strong>It’s driving engineers and researchers overseas. (<a href="https://www.bloomberg.com/news/articles/2026-11-20/h-1b-visa-delays-and-trump-rules-force-tech-workers-to-leave-us">Bloomberg</a> $)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>9 GLP-1 weight-loss drugs could free up farmland larger than Italy<br></strong>Their use could transform the global food system. (<a href="https://theconversation.com/weight-loss-drugs-could-free-up-an-area-of-farmland-larger-than-italy-new-study-291114">Conversation</a>)<br><em>+ They may also slow biological aging.</em> (<a href="https://www.technologyreview.com/2026/10/06/1145836/weight-loss-drugs-glp1-lilly-novo-aging-clocks/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">MIT Technology Review</a>)</p>
+
+
+
+<p class="wp-block-paragraph"><strong>10 BepiColombo has become the second spacecraft to orbit Mercury<br></strong>Its probes will study the planet’s surface and surroundings. (<a href="https://www.nature.com/articles/d41586-026-03803-8">Nature</a>)<br><em>+ Mercury’s ancient ice could hold clues to the origins of life.</em> (<a href="https://www.newyorker.com/science/elements/the-mystery-of-mercury">New Yorker</a> $)</p>
+
+
+
+<p class="has-medium-font-size wp-block-paragraph"><strong>Quote of the day</strong></p>
+
+
+
+<h2 class="wp-block-heading"><strong>“It was the most expensive sex since Helen of Troy.”&nbsp;</strong></h2>
+
+
+
+<p class="wp-block-paragraph">—John Kennedy, US senator from Louisiana, <a href="https://www.nbcnews.com/meet-the-press/transcripts/meet-press-november-22-2026-rcna610681">tells NBC’s Meet the Press</a> that Jensen Huang’s alleged affair could prove costly for efforts to prevent China from obtaining AI chips.</p>
+
+
+
+<p class="has-medium-font-size wp-block-paragraph"><strong>One more thing</strong></p>
+
+
+
+<figure class="wp-block-image size-large"><img decoding="async" src="https://wp.technologyreview.com/wp-content/uploads/2025/08/starlink-grid-gradient.jpg?fit=1920,1280" alt=""/></figure>
+
+
+
+<h4 class="wp-block-heading"><strong><br></strong><strong>On the ground in Ukraine’s largest Starlink repair shop</strong></h4>
+
+
+
+<p class="wp-block-paragraph">Starlink is critical to Ukraine’s fight against Russia, but Donald Trump’s fickle foreign policy and reports of Elon Musk restricting Ukraine’s access to the service have cast the technology’s future in the country into doubt.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">For now, Starlink access largely comes down to the unofficial community of users and engineers, including the expert “Dr. Starlink”—famous for his creative ways of customizing the systems—who have kept Ukraine in the fight, both on and off the front line.<br><br>He gave MIT Technology Review exclusive access to his unofficial Starlink repair workshop in the city of Lviv. <a href="https://www.technologyreview.com/2025/08/21/1122035/ukraines-largest-starlink-repair-shop/?utm_source=the_download&amp;utm_medium=email&amp;utm_campaign=the_download.unpaid.engagement&amp;utm_term=*%7CSUBCLASS%7C*&amp;utm_content=*%7CDATE:m-d-Y%7C*">Here’s what we learned</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><em>—Charlie Metcalfe</em></p>
+
+
+
+<p class="has-medium-font-size wp-block-paragraph"><strong>We can still have nice things</strong></p>
+
+
+
+<p class="wp-block-paragraph"><em>A place for comfort, fun, and distraction to brighten up your day. (Got any ideas?</em> <a href="mailto:thomas.macaulay@technologyreview.com"><em>Drop me a line</em></a><em>.)</em></p>
+
+
+
+<p class="wp-block-paragraph">+ This otherworldly <a href="https://www.newscientist.com/article/2599610-otherworldly-image-of-a-porcelain-crab-wins-ocean-photography-contest/?utm_campaign=RSS%7CNSNS&amp;utm_content=home&amp;utm_medium=RSS&amp;utm_source=NSNS">image of a porcelain crab</a> has won the Oceania Photo Contest.<br>+ Cracking a smile regularly may be good not just for your mood but also <a href="https://apnews.com/article/smiling-health-benefits-3db9590cadb4fd062c0977a7e0fabbb0">for your health</a>.<br>+ 95-year-old William Shatner is now <a href="https://www.youtube.com/watch?v=yI1uNUdG5g8">performing Metallica covers</a> with his band, the *uckers.<br>+ Join a wingsuit champion on <a href="https://www.youtube.com/watch?v=Aq_pI6fsHQo">an exhilarating flight</a> down a mountain road at more than 200km/h.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1149548</post-id>	</item>
+		<item>
+		<title>Why using rocks for carbon removal could eventually reduce crop growth</title>
+		<link>https://www.technologyreview.com/2026/11/23/1149392/why-using-rocks-for-carbon-removal-could-eventually-reduce-crop-growth/</link>
+		
+		<dc:creator><![CDATA[James Temple]]></dc:creator>
+		<pubDate>Mon, 23 Nov 2026 11:00:00 +0000</pubDate>
+				<category><![CDATA[Climate change and energy]]></category>
+		<category><![CDATA[App]]></category>
+		<category><![CDATA[Summary]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1149392</guid>
+
+					<description><![CDATA[Tech companies are investing a lot of hope and money in rocks. Google, Microsoft, and others have committed hundreds of millions of dollars to get startups to spread crushed basalt, olivine, or other alkaline materials across farms, in an effort to capture carbon from the air and lock it away. A number of influential models&#8230;]]></description>
+										<content:encoded><![CDATA[<div data-chronoton-summary="&lt;ul&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;Rocks have limits:&lt;/strong&gt; New research suggests that spreading crushed rock on farmland to capture carbon — a practice called enhanced rock weathering — could raise soil pH to levels that harm crops, potentially capping the method&#039;s usefulness at a fraction of earlier estimates.&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;Big money, big questions:&lt;/strong&gt; Tech giants including Google have committed hundreds of millions to ERW, even as scientists debate whether some projects have overstated how much carbon they actually remove.&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;The science is still catching up:&lt;/strong&gt; Researchers say lingering questions about key variables — including how much carbon will make it to the oceans — introduce serious uncertainty about what&#039;s permanent, and what&#039;s just wishful accounting.&lt;/li&gt;&lt;br&gt;&lt;/ul&gt;" data-chronoton-post-id="1149392" data-chronoton-expand-collapse="1" data-chronoton-analytics-enabled="1"></div>
+
+
+<p class="wp-block-paragraph">Tech companies are investing a lot of hope and money in rocks.</p>
+
+
+
+<p class="wp-block-paragraph">Google, Microsoft, and others have committed hundreds of millions of dollars to get startups to spread crushed basalt, olivine, or other alkaline materials across farms, in an effort to capture carbon from the air and lock it away. A number of influential models have found that this approach, known as enhanced rock weathering (ERW), could eventually remove 3 billion to 8 billion metric tons of carbon dioxide per year, helping to slow or one day even reverse global warming. An additional promise is that these applications of rock could help farmers by improving the quality of their soil.</p>
+
+
+
+<p class="wp-block-paragraph">But a pair of <a href="https://files.carbonplan.org/Enhanced-Weathering-Scoping-Models-Preprint-11-20-2026.pdf">preprint</a> <a href="https://files.carbonplan.org/Enhanced-Weathering-IAMs-Preprint-11-20-2026.pdf">studies</a> set for release today raise serious questions about how much material could be added to that soil before it may actually reduce the crop yields that are essential to farmers’ livelihoods, <em>MIT Technology Review</em> can exclusively report.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Cutting back on the rock applications to prevent these negative effects would shrink the method’s carbon dioxide removal capacity, likely capping it at less than a billion tons per year. The analyses were led by researchers at CarbonPlan, a San Francisco nonprofit known for rigorous scientific analysis of carbon removal methods.</p>
+
+
+
+<p class="wp-block-paragraph">These concerns come on top of a <a href="https://carbonplan.org/research/modeling-bytes-02-roughness?st_source=ai_overview">series</a> of scientific questions about how to accurately estimate the carbon removal achieved through this approach and the possibility that some projects have <a href="https://carbonplan.org/blog/lithos-first-issuance?st_source=ai_overview">overstated it</a>, which researchers at CarbonPlan <a href="https://milkywire.com/articles/buyers-of-enhanced-rock-weathering-credits-need-to-ask-for-the-right-type-of-mrv">and elsewhere</a> have raised in recent months and years.</p>
+
+
+
+<p class="wp-block-paragraph">“There’s still a heck of a lot we need to learn about ERW,” says Tyler Kukla, a research scientist at CarbonPlan and lead author of the new reports. “But a real tension, to me, exists between this massive amount of uncertainty and the big questions we have about whether or not this works, sitting alongside tremendous efforts to scale it up really quickly.”&nbsp;&nbsp;</p>
+
+
+
+<h3 class="wp-block-heading"><strong>How it works</strong></h3>
+
+
+
+<p class="wp-block-paragraph">There is no scientific dispute that certain rocks and minerals help to sequester carbon. Rain captures carbon dioxide molecules as it falls through the atmosphere, forming carbonic acid. When it lands on exposed silicate materials, that weak acid dissolves or chemically “weathers” the rocks.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">The resulting calcium, magnesium, and carbon (in the form of bicarbonate) then travel on a long journey through creeks, streams, and rivers until they reach the ocean, where corals, mollusks, and other marine organisms may eventually use them to form calcium carbonate shells. As they die, those shells fall to the seafloor, combine with sediments, and form limestone rock that locks away the carbon.</p>
+
+
+
+<p class="wp-block-paragraph">If you thought that explanation was long, just imagine how long the process takes to unfold in real life! It’s not called the <a href="https://science.nasa.gov/earth/earth-observatory/the-carbon-cycle/?st_source=ai_overview">slow carbon cycle</a> for nothing.<br><br>“Enhanced” rock weathering promises to accelerate the process. Grinding up the rocks and spreading them across fields creates much more surface area for carbonic acid to react with—and that should ultimately direct more carbon into the oceans.</p>
+
+
+
+<p class="wp-block-paragraph">ERW doesn’t require as much energy or infrastructure as other carbon dioxide removal options like direct-air-capture plants, and at least in the early rollout stages it can largely rely on waste material from rock mining operations.</p>
+
+
+
+<p class="wp-block-paragraph">But the big selling point is that there can be an economic benefit to doing it; it’s not just a cost like other forms of carbon removal. Added to agricultural soils, these sorts of rocks can increase nutrients, reduce acidity, and improve water retention, helping to boost crop yields (at least up to a point). Indeed, many farmers already routinely add crushed-up limestone to their soil to counteract the increased acidity caused by fertilizer use and other agricultural practices.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">So carrying out enhanced rock weathering could merely be a matter of switching to other types of rock with the potential to lock away more carbon (about twice as much as limestone). </p>
+
+
+
+<p class="wp-block-paragraph">“It’s something the Earth has been doing for billions of years,” says Mary Yap, chief executive and cofounder of Lithos Carbon, an ERW startup. “It can scale. We know it works kinetically.”<br><br>“If we can figure out where in the world are the best places to do this and then make that happen,” she adds, “it can help both the communities and also help our atmosphere.”</p>
+
+
+
+<p class="wp-block-paragraph">Enhanced rock weathering could be of particular benefit to farmers who haven’t been able to manage their soil acidity, including many subsistence farmers in poorer parts of the world, says Tim Jesper Suhrhoff, a postdoctoral fellow at the Yale Center for Natural Carbon Capture. One <a href="https://cdrxiv.org/preprint/483?version=1">recent study</a> found that ERW boosted the median yields of smallholder farmers in India by more than 20%.</p>
+
+
+
+<p class="wp-block-paragraph">“That is huge for subsistence farmers,” he says.</p>
+
+
+
+<h3 class="wp-block-heading">Agricultural limits</h3>
+
+
+
+<p class="wp-block-paragraph">But the new findings, which have not yet been peer-reviewed, suggest there could be a steep trade-off, at a certain point, between benefits for farmers and benefits for the climate.</p>
+
+
+
+<p class="wp-block-paragraph">A number of modeling studies that inform UN climate reports and national climate efforts have estimated that adding crushed rock to agricultural land could store away four to 12 tons of carbon dioxide per hectare per year (though some estimate lower levels). But the authors state in one of the <a href="https://files.carbonplan.org/Enhanced-Weathering-Scoping-Models-Preprint-11-20-2026.pdf">new papers</a> that these findings don’t account for the ways that significant levels of enhanced rock weathering will alter the pH of agricultural soil over time.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Initially it should merely reduce the soil acidity, but adding too much of these materials would eventually push up the pH beyond neutral and into alkaline territory. That could cause micronutrient deficiencies, disease susceptibility, and other problems for certain crops, potentially reducing yields—and, by extension, food supplies and farm revenue. That would likely force farmers to halt the practice, at least until soil pH returns to favorable levels.</p>
+
+
+
+<p class="wp-block-paragraph">The analysis found that preventing the more extreme effects of soil alkalization could limit ERW’s total potential to around 600 million tons of carbon dioxide removal per year, and even that may push pH levels too high for some crops, Kukla says. That’s a fraction of what some models have estimated.</p>
+
+
+
+<p class="wp-block-paragraph">“All of these models are assuming really, really optimistic things about what enhanced weathering can accomplish,” he says. “And when you just layer in the geochemistry that they’re missing, the numbers not only go down but get really uncertain.”&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">The researchers intend to submit the papers to peer-reviewed journals.</p>
+
+
+
+<h3 class="wp-block-heading"><strong>Rising popularity</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Companies have been investing more and more money in ERW. In September, Google <a href="https://blog.google/company-news/outreach-and-initiatives/sustainability/terradot-superpollutants-carbon-removal/">announced</a> its largest carbon removal deal, as well as the biggest for this method to date: an agreement with the company Terradot to work with rice farmers in southern Brazil to apply enough crushed rock to their fields to draw down a million tons of carbon by 2040. (The deal includes a separate effort to cut methane emissions by draining the flooded paddies.) Google didn’t respond to an inquiry from <em>MIT Technology Review</em>.</p>
+
+
+
+<p class="wp-block-paragraph">Frontier, a coalition of companies that has committed to purchase $1.8 billion of carbon dioxide removal, has dedicated <a href="https://frontierclimate.com/portfolio?pathway=enhanced_weathering">$121 million</a> to prepurchasing 333,000 tons’ worth through enhanced rock weathering. That includes <a href="https://frontierclimate.com/writing/lithos?st_source=ai_overview">a $57 million deal</a> with Lithos to remove more than 150,000 tons.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Zeke Hausfather, climate research lead at Frontier, says the early data from their deals has demonstrated consistent weathering of rock across hundreds of fields.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">He acknowledges there are remaining uncertainties, including how much of the carbon may be released before it’s permanently sequestered in the ocean. But he adds that those and other issues are all the subject of ongoing studies—including some Frontier has backed—by both ERW companies and&nbsp; academic groups.</p>
+
+
+
+<p class="wp-block-paragraph">All told, companies have committed to spending about $670 million on enhanced rock weathering to date, based on an average cost of about $350 per ton, according to CDR.fyi, a public-benefit corporation that provides independent data on the carbon removal sector. A working group of the UN’s climate panel, the European Commission, and other government agencies are also in discussions about the possibility of incorporating ERW into national or regional climate efforts.</p>
+
+
+
+<h3 class="wp-block-heading"><strong>Tempered expectations</strong>&nbsp;</h3>
+
+
+
+<p class="wp-block-paragraph">The new papers add to a growing recognition that enhanced rock weathering is more constrained and “<a href="https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2024.1510747/full">more complicated</a> than we initially thought,” says <a href="https://www.ce.washington.edu/facultyfinder/rebecca-b-neumann">Rebecca Neumann</a>, who leads a hydro-biogeochemistry research group at the University of Washington but was not involved in the studies.</p>
+
+
+
+<p class="wp-block-paragraph">In April, researchers at CarbonPlan, the nonprofit that led the new studies, <a href="https://carbonplan.org/blog/lithos-first-issuance?st_source=ai_overview">raised concerns</a> about an <a href="https://registry.puro.earth/projects/606367">allotment of carbon credits</a> that Lithos received for this method. The startup claimed to have removed 8.3 tons of carbon dioxide per hectare per year through ERW, but the CarbonPlan team noted that this figure exceeds around 90% of the rates reported in previously published experiments.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">CarbonPlan followed up on that report the following month with <a href="https://carbonplan.org/research/modeling-bytes-02-roughness?st_source=ai_overview">an analysis</a> finding that modeling of enhanced weathering has often relied on an equation that could inflate the surface area of the crushed rock—and, in turn, overstate the amount of carbon dioxide removal achieved.</p>
+
+
+
+<p class="wp-block-paragraph">Finally, <a href="https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2024.1524998/full">several</a> <a href="https://www.carbon-drawdown.de/blog/2025-1-29-what-we-learned-from-the-worlds-largest-greenhouse-experiment">studies</a> last year highlighted a known but important issue: Magnesium and calcium ions can get trapped in soil for long periods instead of traveling with the bicarbonate into the oceans. That creates a risk that the bicarbonate will simply dissolve back into carbon dioxide and water again, “resulting in no carbon removed,” <a href="https://milkywire.com/articles/buyers-of-enhanced-rock-weathering-credits-need-to-ask-for-the-right-type-of-mrv">explained</a> Robert Höglund, cofounder of CDR.fyi, in an online post. Or it may delay the carbon removal by years to decades.</p>
+
+
+
+<p class="wp-block-paragraph">“I’m not saying it doesn’t work,” Höglund said in an interview. “I’m pointing out there’s a lot of uncertainty about what’s permanent and how we should measure it.”</p>
+
+
+
+<p class="wp-block-paragraph">Lithos’s Yap stresses that the high rate of carbon removal the company reported in that instance simply reflected large applications of more finely crushed rock on farms with favorable soil chemistry, adding that the project applied as much as 10 times more per hectare than some of the studies cited in the CarbonPlan post. She also criticized the nonprofit for not contacting the company before posting its results and for publishing them on a blog instead of in peer-reviewed literature.<br><br>Kukla says CarbonPlan did account for higher applications of crushed rock in its analysis.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">A few additional findings further underscore the complexity and uncertainty surrounding this approach. For example,&nbsp;a more recent preprint suggests that the equation CarbonPlan critiqued does accurately capture the rock surface area in some cases. Meanwhile, other papers <a href="https://iopscience.iop.org/article/10.1088/1748-9326/ade0d5">have found</a> that the problem of trapped calcium and magnesium ions could be mitigated through location choices and certain land management practices.</p>
+
+
+
+<h3 class="wp-block-heading">Healthy debate</h3>
+
+
+
+<p class="wp-block-paragraph">But all this back and forth raises an obvious question: how can commercial deployments of this practice proceed while the scientific debate is still unfolding?</p>
+
+
+
+<p class="wp-block-paragraph">Kevin Sutherland, a carbon removal scientist at Isometric, one of the first carbon registries to develop methods for certifying how much carbon a project draws out of the atmosphere, says the company accounts for these scientific uncertainties by quantifying the climate benefits of ERW conservatively.</p>
+
+
+
+<p class="wp-block-paragraph">“In practice, this means projects receive fewer certificates than our best estimate of the carbon they remove,” he explained in an emailed response. “We would always rather issue too few certificates than too many.”</p>
+
+
+
+<p class="wp-block-paragraph">Despite the recent findings, Neumann says that ERW is still a promising approach for helping farmers and the climate, even if the carbon removal potential is significantly lower than initially hoped.</p>
+
+
+
+<p class="wp-block-paragraph">Yale’s Suhrhoff, who also read over the new findings but was not involved in the research, says that providing a clearer sense of ideal application levels can help the approach catch on. “If we figure out where enhanced rock weathering makes sense agronomically and how much enhanced rock weathering to do to reach agronomic optimal conditions, I think this can actually greatly improve the realistic uptake speed of this technology,” he says.</p>
+
+
+
+<p class="wp-block-paragraph">Kukla himself stresses that none of CarbonPlan’s research suggests enhanced rock weathering doesn’t work or can’t make a meaningful contribution to slowing down climate change.</p>
+
+
+
+<p class="wp-block-paragraph">But it’s important to understand the potential scale, he adds, because the world needs to know how much we can count on any given form of carbon removal—and how hard we’ll need to pull on other climate levers, including the basic job of cutting greenhouse-gas emissions.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">“This is all just about calibrating our expectations and grounding them in the science as best as we can,” he says.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1149392</post-id>	</item>
+	</channel>
+</rss>

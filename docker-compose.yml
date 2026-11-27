@@ -1,0 +1,19 @@
+# =========================================================================
+# Docker Compose: Standalone Real-Time News Stream
+# Runs PHP 7.2 Apache container with zero database requirements
+# =========================================================================
+
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: nexus_news_app
+    restart: unless-stopped
+    ports:
+      - "8080:80" # Access live site at http://localhost:8080
+    volumes:
+      # Live volume mount: changes in ./src will instantly reflect without rebuilding
+      - ./src:/var/www/html
+    environment:
+      - APP_ENV=production
