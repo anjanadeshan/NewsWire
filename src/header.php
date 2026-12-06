@@ -12,16 +12,16 @@ if (!isset($categories[$activeCategory])) {
 
 // Category-specific SEO & AEO Descriptions
 $seoDescriptions = [
-    'all'      => 'DeshWire is an open, real-time news wire curating live verified Sri Lankan breaking news (Helakuru Esana, Ada Derana, The Island, LBO) and global reporting (BBC, Al Jazeera, NYT, France 24, DW, MIT Tech Review, The Register).',
+    'all'      => 'DeshWire is an open, real-time news wire curating live verified Sri Lankan breaking news (Helakuru Esana, Ada Derana, The Island, LBO) and global reporting (BBC, Al Jazeera, NYT, ABC News, France 24, DW, MIT Tech Review, The Register).',
     'srilanka' => 'Real-time Sri Lankan breaking news, politics, and economics featuring bilingual reports from Helakuru Esana, Ada Derana (Sinhala & English), The Island LK, and Lanka Business Online.',
-    'world'    => 'Live international news, geopolitics, and global affairs aggregated from BBC World, Al Jazeera, The New York Times, France 24, DW News, and NPR.',
-    'tech'     => 'Deep technology, AI development, systems engineering, and cybersecurity briefing from MIT Technology Review, The Register, Ars Technica, and The Verge.',
+    'world'    => 'Live international news, geopolitics, and global affairs aggregated from BBC World, Al Jazeera, The New York Times, ABC News, France 24, DW News, and NPR.',
+    'tech'     => 'Deep technology, AI development, systems engineering, and cybersecurity briefing from MIT Technology Review, The Register, Ars Technica, Hacker News, and Spaceflight News.',
 ];
 
 $pageDesc = $seoDescriptions[$activeCategory] ?? $seoDescriptions['all'];
 $pageTitleText = ($activeCategory === 'all')
-    ? APP_NAME . ' — ' . APP_TAGLINE
-    : APP_NAME . ' — ' . $categories[$activeCategory]['label'] . ' News Briefing';
+    ? APP_NAME . ' | ' . APP_TAGLINE
+    : APP_NAME . ' | ' . $categories[$activeCategory]['label'] . ' News Briefing';
 
 // Canonical URL resolution
 $scheme = (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on') || (isset($_SERVER['HTTP_X_FORWARDED_PROTO']) && $_SERVER['HTTP_X_FORWARDED_PROTO'] === 'https') ? 'https' : 'http';

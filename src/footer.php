@@ -147,5 +147,86 @@
         });
     })();
     </script>
+
+    <?php if ((int)date('n') === 12): ?>
+    <canvas id="december-snow" aria-hidden="true" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40;"></canvas>
+    <script>
+    (function () {
+        if (new Date().getMonth() !== 11) return;
+        if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+        var canvas = document.getElementById('december-snow');
+        if (!canvas || !canvas.getContext) return;
+        var ctx = canvas.getContext('2d');
+
+        var width = 0, height = 0, dpr = 1, particles = [], rafId = null;
+
+        function createParticle(randomY) {
+            return {
+                x: Math.random() * width,
+                y: randomY ? Math.random() * height : -6,
+                r: 0.8 + Math.random() * 1.4,
+                vy: 0.35 + Math.random() * 0.7,
+                vx: (Math.random() - 0.5) * 0.25,
+                phase: Math.random() * Math.PI * 2,
+                sway: 0.2 + Math.random() * 0.35,
+                alpha: 0.16 + Math.random() * 0.38
+            };
+        }
+
+        function resize() {
+            dpr = Math.min(window.devicePixelRatio || 1, 2);
+            width = window.innerWidth;
+            height = window.innerHeight;
+            canvas.width = Math.floor(width * dpr);
+            canvas.height = Math.floor(height * dpr);
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+            var targetCount = width < 768 ? 22 : 42;
+            while (particles.length < targetCount) particles.push(createParticle(true));
+            if (particles.length > targetCount) particles.length = targetCount;
+        }
+
+        function tick() {
+            ctx.clearRect(0, 0, width, height);
+            for (var i = 0; i < particles.length; i++) {
+                var p = particles[i];
+                p.phase += 0.012;
+                p.y += p.vy;
+                p.x += p.vx + Math.sin(p.phase) * p.sway;
+
+                if (p.y > height + 6) {
+                    particles[i] = createParticle(false);
+                    continue;
+                }
+                if (p.x > width + 6) p.x = -6;
+                else if (p.x < -6) p.x = width + 6;
+
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+                ctx.fillStyle = 'rgba(226, 232, 240, ' + p.alpha.toFixed(2) + ')';
+                ctx.fill();
+            }
+            rafId = requestAnimationFrame(tick);
+        }
+
+        function handleVisibility() {
+            if (document.hidden) {
+                if (rafId) {
+                    cancelAnimationFrame(rafId);
+                    rafId = null;
+                }
+            } else if (!rafId) {
+                rafId = requestAnimationFrame(tick);
+            }
+        }
+
+        resize();
+        window.addEventListener('resize', resize, { passive: true });
+        document.addEventListener('visibilitychange', handleVisibility);
+        rafId = requestAnimationFrame(tick);
+    })();
+    </script>
+    <?php endif; ?>
 </body>
 </html>

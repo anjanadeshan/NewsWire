@@ -104,10 +104,10 @@ DeshWire continuously monitors and aggregates over **18+ verified newsrooms** or
 | **🌍 World** | **France 24** | English | RSS 2.0 | Enclosure Modules |
 | **🌍 World** | **Deutsche Welle (DW News)** | English | RDF / XML | Parallel `og:image` Extraction |
 | **🌍 World** | **NPR News** | English | RSS 2.0 | Inline Media Extraction |
+| **🌍 World** | **ABC News** | English | RSS 2.0 | High-Res Media Thumbnails |
 | **⚡ Tech & AI** | **MIT Technology Review** | English | RSS 2.0 | Inline Media Extraction |
 | **⚡ Tech & AI** | **The Register** | English | Atom 1.0 | Media Enclosures |
 | **⚡ Tech & AI** | **Ars Technica** | English | RSS 2.0 | Inline Media Extraction |
-| **⚡ Tech & AI** | **The Verge** | English | Atom 1.0 | Inline Media Extraction |
 | **⚡ Tech & AI** | **Hacker News (Algolia Wire)** | English | REST API | Instant Story Links |
 | **⚡ Tech & AI** | **Spaceflight News** | English | REST API v4 | HD Satellite Imagery |
 

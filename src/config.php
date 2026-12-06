@@ -22,7 +22,7 @@ define('CACHE_TTL_SECONDS', 300); // 5-minute cache per source
 function getNewsCategories() {
     return [
         'all' => [
-            'label' => 'Quick Briefing',
+            'label' => 'Quick News Briefing',
             'desc'  => 'Latest breaking headlines across Sri Lanka, World, and Tech',
         ],
         'srilanka' => [
@@ -31,11 +31,11 @@ function getNewsCategories() {
         ],
         'world' => [
             'label' => 'International',
-            'desc'  => 'Global reporting from BBC World, Al Jazeera, NYT, France 24, DW & NPR',
+            'desc'  => 'Global reporting from BBC World, Al Jazeera, NYT, ABC News, France 24, DW & NPR',
         ],
         'tech' => [
             'label' => 'Tech & Science',
-            'desc'  => 'Technology, AI & engineering from MIT Tech Review, The Register, Ars, Verge, HN & Space',
+            'desc'  => 'Technology, AI & engineering from MIT Tech Review, The Register, Ars, HN & Space',
         ],
     ];
 }
@@ -156,6 +156,15 @@ function getNewsSources() {
             'lang'     => 'en',
             'color'    => '#4f46e5',
         ],
+        'abcnews' => [
+            'name'     => 'ABC News',
+            'short'    => 'ABC News',
+            'category' => 'world',
+            'type'     => 'rss',
+            'url'      => 'https://abcnews.go.com/abcnews/topstories',
+            'lang'     => 'en',
+            'color'    => '#0369a1',
+        ],
 
         // --- TECH & SCIENCE ---
         'bbc_tech' => [
@@ -193,15 +202,6 @@ function getNewsSources() {
             'url'      => 'https://feeds.arstechnica.com/arstechnica/index',
             'lang'     => 'en',
             'color'    => '#ea580c',
-        ],
-        'theverge' => [
-            'name'     => 'The Verge',
-            'short'    => 'The Verge',
-            'category' => 'tech',
-            'type'     => 'rss',
-            'url'      => 'https://www.theverge.com/rss/index.xml',
-            'lang'     => 'en',
-            'color'    => '#e11d48',
         ],
         'hackernews' => [
             'name'     => 'Hacker News',

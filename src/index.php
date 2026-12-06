@@ -69,7 +69,7 @@ $initialHasMore = $initialResult['has_more'] ?? false;
 $initialActiveSources = $initialResult['sources_active'] ?? 0;
 $initialTotalSources = $initialResult['sources_total'] ?? 0;
 
-$pageTitle = APP_NAME . ' — ' . $categories[$activeCategory]['label'];
+$pageTitle = APP_NAME . ' | ' . $categories[$activeCategory]['label'];
 require_once __DIR__ . '/header.php';
 
 // Prepare JSON metadata for client-side category/source switching
@@ -245,7 +245,7 @@ foreach ($allSources as $key => $meta) {
         var cat = CATEGORIES[state.category] || CATEGORIES.all;
         titleEl.textContent = cat.label;
         descEl.textContent = cat.desc;
-        document.title = 'DeshWire — ' + cat.label;
+        document.title = 'DeshWire | ' + cat.label;
 
         document.querySelectorAll('#category-nav .cat-tab').forEach(function (tab) {
             tab.classList.toggle('active', tab.getAttribute('data-category') === state.category);

@@ -148,8 +148,19 @@ function extractFeedItemImage($entry, $rawHtml = '') {
     if (isset($namespaces['media'])) {
         $media = $entry->children($namespaces['media']);
         if (isset($media->thumbnail)) {
-            $attrs = $media->thumbnail->attributes();
-            if (!empty($attrs['url'])) return (string)$attrs['url'];
+            $bestUrl = '';
+            $bestWidth = -1;
+            foreach ($media->thumbnail as $mt) {
+                $attrs = $mt->attributes();
+                if (!empty($attrs['url'])) {
+                    $w = isset($attrs['width']) ? (int)$attrs['width'] : 0;
+                    if ($w >= $bestWidth) {
+                        $bestWidth = $w;
+                        $bestUrl = (string)$attrs['url'];
+                    }
+                }
+            }
+            if ($bestUrl !== '') return $bestUrl;
         }
         if (isset($media->content)) {
             foreach ($media->content as $mc) {
@@ -204,7 +215,7 @@ function parseRssOrAtomFeed($xmlString, $sourceKey, array $meta, $maxItems = 18)
         // RDF (e.g. DW World)
         $entries = $xml->item;
     } elseif (isset($xml->entry)) {
-        // Atom (e.g. The Verge)
+        // Atom (e.g. The Register)
         $entries = $xml->entry;
         $isAtom = true;
     }
